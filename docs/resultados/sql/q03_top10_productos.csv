@@ -1,0 +1,11 @@
+posicion,producto_id,producto,categoria,ventas_netas,margen,margen_pct
+1,P0004,Laptop Kaisen LA-121,Tecnología,576351.9,56827.26,9.86
+2,P0012,Laptop Lumo LA-177,Tecnología,331401.64,43898.54,13.25
+3,P0001,Laptop Norvik LA-100,Tecnología,329210.89,41214.58,12.52
+4,P0006,Laptop Aurora LA-135,Tecnología,263718.08,28977.71,10.99
+5,P0029,Audífonos Tecnix AU-142,Tecnología,257033.67,77425.79,30.12
+6,P0010,Laptop Lumo LA-163,Tecnología,246979.04,19693.14,7.97
+7,P0052,Electrodoméstico de cocina Orbita CO-121,Electrohogar,234190.59,58640.36,25.04
+8,P0003,Laptop Vértice LA-114,Tecnología,234168.79,20130.92,8.6
+9,P0007,Laptop Vértice LA-142,Tecnología,221505.31,21825.63,9.85
+10,P0066,Aspiradora Praxis LI-135,Electrohogar,187399.87,55999.94,29.88

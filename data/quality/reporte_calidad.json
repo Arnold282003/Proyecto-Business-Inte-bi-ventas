@@ -1,0 +1,153 @@
+{
+  "limpieza": {
+    "filas_crudas_clientes": 4263,
+    "filas_crudas_productos": 168,
+    "filas_crudas_ventas": 81718,
+    "clientes_duplicados_eliminados": 63,
+    "clientes_sin_email": 126,
+    "clientes_segmento_homologado": 420,
+    "clientes_sin_canal_captacion": 105,
+    "productos_duplicados_eliminados": 4,
+    "productos_categoria_homologada": 29,
+    "productos_marca_recuperada": 8,
+    "tiendas_canal_homologado": 5,
+    "ventas_duplicadas_eliminadas": 723,
+    "rechazo_fecha_vacia": 35,
+    "rechazo_fecha_invalida": 50,
+    "rechazo_fecha_fuera_de_rango": 60,
+    "rechazo_cantidad_no_positiva": 210,
+    "rechazo_cantidad_no_entera": 0,
+    "rechazo_cliente_inexistente": 110,
+    "rechazo_producto_inexistente": 70,
+    "rechazo_tienda_inexistente": 0,
+    "rechazo_precio_faltante": 0,
+    "rechazo_precio_atipico": 55,
+    "rechazo_descuento_invalido": 0,
+    "ventas_costo_imputado": 482,
+    "filas_limpias_clientes": 4200,
+    "filas_limpias_productos": 164,
+    "filas_limpias_ventas": 80405
+  },
+  "validaciones": [
+    {
+      "validacion": "clave_unica_dim_fecha",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "clave_unica_dim_cliente",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "clave_unica_dim_producto",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "clave_unica_dim_tienda",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "clave_unica_fact_ventas",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "integridad_fact_ventas_fecha",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "integridad_fact_ventas_cliente_id",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "integridad_fact_ventas_producto_id",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "integridad_fact_ventas_tienda_id",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "sin_nulos_fact_ventas",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "sin_nulos_dim_cliente",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "sin_nulos_dim_producto",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "sin_nulos_dim_tienda",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "cantidad_positiva",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "precio_positivo",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "costo_positivo",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "descuento_entre_0_y_90pct",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "costo_lista_menor_que_precio_lista",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "venta_neta_cuadra",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "margen_cuadra",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "venta_posterior_al_alta_del_cliente",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "venta_posterior_a_apertura_de_tienda",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "pedido_consistente",
+      "filas_con_error": 0,
+      "ok": true
+    },
+    {
+      "validacion": "calendario_sin_huecos",
+      "filas_con_error": 0,
+      "ok": true
+    }
+  ]
+}

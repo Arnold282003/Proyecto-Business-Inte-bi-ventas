@@ -1,0 +1,89 @@
+table Productos
+	lineageTag: eed23f8d-dc52-4e3e-8490-e20075893bbe
+
+	column ProductoID
+		dataType: string
+		isHidden
+		lineageTag: 667afb74-a921-4ea5-b2ec-acce57f9d0e0
+		summarizeBy: none
+		sourceColumn: ProductoID
+
+	column Producto
+		dataType: string
+		lineageTag: 75dd6b86-6826-418e-9514-e5247cf60dd1
+		summarizeBy: none
+		sourceColumn: Producto
+
+	column Categoría
+		dataType: string
+		lineageTag: c5f25dfb-90db-4ec6-81df-40aa4979a4fb
+		summarizeBy: none
+		sourceColumn: Categoría
+
+	column Subcategoría
+		dataType: string
+		lineageTag: 8673cc55-a8e2-4f02-a93c-30f671dd0f36
+		summarizeBy: none
+		sourceColumn: Subcategoría
+
+	column Marca
+		dataType: string
+		lineageTag: e0ff53c9-85cd-4f74-b374-9aeb4aa0bcf0
+		summarizeBy: none
+		sourceColumn: Marca
+
+	column 'Precio Lista'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: b1e5e6bd-a22e-4296-a47b-193a065fa886
+		summarizeBy: none
+		sourceColumn: Precio Lista
+
+	column 'Costo Estándar'
+		dataType: double
+		formatString: #,0.00
+		lineageTag: eefb4204-27d4-4e1e-9125-774df61d758a
+		summarizeBy: none
+		sourceColumn: Costo Estándar
+
+	hierarchy 'Jerarquía Producto'
+		lineageTag: 9aacb799-3902-41cd-a92e-59d6f7f066b1
+
+		level Categoría
+			lineageTag: ee0266f6-5351-40a5-9ac8-ce5f30ce3fed
+			column: Categoría
+
+		level Subcategoría
+			lineageTag: 173b7084-896d-49a9-916e-aaa384ebfe26
+			column: Subcategoría
+
+		level Producto
+			lineageTag: 5f3f461e-784e-40ed-9e2e-3816f81b2d7d
+			column: Producto
+
+	partition Productos = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_producto.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"producto_id", type text},
+				        {"nombre", type text},
+				        {"categoria", type text},
+				        {"subcategoria", type text},
+				        {"marca", type text},
+				        {"precio_lista", type number},
+				        {"costo_estandar", type number}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {
+				        {"producto_id", "ProductoID"},
+				        {"nombre", "Producto"},
+				        {"categoria", "Categoría"},
+				        {"subcategoria", "Subcategoría"},
+				        {"marca", "Marca"},
+				        {"precio_lista", "Precio Lista"},
+				        {"costo_estandar", "Costo Estándar"}})
+				in
+				    Renombrado
+

@@ -1,0 +1,18 @@
+id_tienda,nombre,ciudad,region,canal,fecha_apertura,metros_cuadrados
+T01,NovaMarket Plaza Central,Villa Central,Centro,Tienda Fisica ,12/03/2018,1450
+T02,NovaMarket Alameda,Villa Central,Centro,Tienda física,2019-07-01,980
+T03,NovaMarket Aurora Mall,Santa Aurora,Centro,Tienda física,2020-02-17,1100
+T04,NovaMarket Mercado Viejo,Santa Aurora,Centro,Tienda física,03/05/2021,620
+T05,NovaMarket Parque Empresarial,Villa Central,Centro,Tienda física,2022-01-10,760
+T06,NovaMarket Bahía,Puerto Almendro,Norte,tienda fisica,05/11/2018,1200
+T07,NovaMarket Muelle,Puerto Almendro,Norte,Tienda física,20/09/2021,640
+T08,NovaMarket San Jacinto,San Jacinto,Norte,Tienda física,2019-04-15,870
+T09,NovaMarket Lago,Lago Sereno,sur,Tienda física,2018-08-27,1050
+T10,NovaMarket Monte Claro,Monte Claro,Sur,Tienda física,2020-10-12,830
+T11,NovaMarket Sendero,Monte Claro,Sur,Tienda física,2022-06-06,540
+T12,NovaMarket Río Dorado,Río Dorado,oriente,tienda fisica,2021-03-08,900
+T13,NovaMarket Esperanza,Nueva Esperanza,Oriente,Tienda física,2024-06-01,780
+T14,NovaMarket Online Centro,Villa Central,Centro,Online,2020-04-01,
+T15,NovaMarket Online Norte,Puerto Almendro,Norte,on-line,01/04/2020,
+T16,NovaMarket Online Sur,Lago Sereno,Sur,Online,2020-04-01,
+T17,NovaMarket Online Oriente,Río Dorado,  Oriente ,ONLINE,01/04/2020,

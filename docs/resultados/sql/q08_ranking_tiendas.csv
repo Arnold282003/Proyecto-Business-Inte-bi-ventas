@@ -1,0 +1,51 @@
+anio,posicion,tienda_id,tienda,region,canal,ventas_netas,puestos_ganados
+2023,1,T14,NovaMarket Online Centro,Centro,Online,318455.86,
+2023,2,T01,NovaMarket Plaza Central,Centro,Tienda física,289022.62,
+2023,3,T06,NovaMarket Bahía,Norte,Tienda física,236667.97,
+2023,4,T12,NovaMarket Río Dorado,Oriente,Tienda física,228464.34,
+2023,5,T09,NovaMarket Lago,Sur,Tienda física,225571.92,
+2023,6,T03,NovaMarket Aurora Mall,Centro,Tienda física,222850.68,
+2023,7,T02,NovaMarket Alameda,Centro,Tienda física,211239.77,
+2023,8,T08,NovaMarket San Jacinto,Norte,Tienda física,195237.8,
+2023,9,T15,NovaMarket Online Norte,Norte,Online,192146.13,
+2023,10,T10,NovaMarket Monte Claro,Sur,Tienda física,161742.79,
+2023,11,T16,NovaMarket Online Sur,Sur,Online,147282.14,
+2023,12,T07,NovaMarket Muelle,Norte,Tienda física,146653.89,
+2023,13,T05,NovaMarket Parque Empresarial,Centro,Tienda física,143609.02,
+2023,14,T04,NovaMarket Mercado Viejo,Centro,Tienda física,128909.55,
+2023,15,T11,NovaMarket Sendero,Sur,Tienda física,104847.07,
+2023,16,T17,NovaMarket Online Oriente,Oriente,Online,68067.0,
+2024,1,T14,NovaMarket Online Centro,Centro,Online,469773.67,0
+2024,2,T15,NovaMarket Online Norte,Norte,Online,329264.85,7
+2024,3,T06,NovaMarket Bahía,Norte,Tienda física,325568.69,0
+2024,4,T01,NovaMarket Plaza Central,Centro,Tienda física,287551.07,-2
+2024,5,T02,NovaMarket Alameda,Centro,Tienda física,238203.16,2
+2024,6,T03,NovaMarket Aurora Mall,Centro,Tienda física,236447.92,0
+2024,7,T09,NovaMarket Lago,Sur,Tienda física,221874.02,-2
+2024,8,T08,NovaMarket San Jacinto,Norte,Tienda física,199222.61,0
+2024,9,T12,NovaMarket Río Dorado,Oriente,Tienda física,194282.78,-5
+2024,10,T16,NovaMarket Online Sur,Sur,Online,192121.05,1
+2024,11,T07,NovaMarket Muelle,Norte,Tienda física,170838.26,1
+2024,12,T10,NovaMarket Monte Claro,Sur,Tienda física,170551.81,-2
+2024,13,T05,NovaMarket Parque Empresarial,Centro,Tienda física,157622.37,0
+2024,14,T04,NovaMarket Mercado Viejo,Centro,Tienda física,150468.51,0
+2024,15,T17,NovaMarket Online Oriente,Oriente,Online,117281.94,1
+2024,16,T11,NovaMarket Sendero,Sur,Tienda física,101289.02,-1
+2024,17,T13,NovaMarket Esperanza,Oriente,Tienda física,68058.13,
+2025,1,T14,NovaMarket Online Centro,Centro,Online,663339.54,0
+2025,2,T15,NovaMarket Online Norte,Norte,Online,420980.27,0
+2025,3,T01,NovaMarket Plaza Central,Centro,Tienda física,317026.96,1
+2025,4,T06,NovaMarket Bahía,Norte,Tienda física,306254.56,-1
+2025,5,T16,NovaMarket Online Sur,Sur,Online,255118.68,5
+2025,6,T08,NovaMarket San Jacinto,Norte,Tienda física,243149.17,2
+2025,7,T03,NovaMarket Aurora Mall,Centro,Tienda física,238227.44,-1
+2025,8,T02,NovaMarket Alameda,Centro,Tienda física,236017.69,-3
+2025,9,T09,NovaMarket Lago,Sur,Tienda física,190027.46,-2
+2025,10,T07,NovaMarket Muelle,Norte,Tienda física,179717.01,1
+2025,11,T10,NovaMarket Monte Claro,Sur,Tienda física,178123.07,1
+2025,12,T05,NovaMarket Parque Empresarial,Centro,Tienda física,170103.56,1
+2025,13,T04,NovaMarket Mercado Viejo,Centro,Tienda física,163395.9,1
+2025,14,T17,NovaMarket Online Oriente,Oriente,Online,144028.36,1
+2025,15,T13,NovaMarket Esperanza,Oriente,Tienda física,135406.38,2
+2025,16,T12,NovaMarket Río Dorado,Oriente,Tienda física,124554.31,-7
+2025,17,T11,NovaMarket Sendero,Sur,Tienda física,95633.22,-1

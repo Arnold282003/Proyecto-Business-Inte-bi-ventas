@@ -1,0 +1,5 @@
+expression RutaDatos = "C:\bi-ventas-powerbi\data\clean\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: f77e9782-ebec-4031-9e23-b4bd3a128082
+
+	annotation PBI_ResultType = Text
+

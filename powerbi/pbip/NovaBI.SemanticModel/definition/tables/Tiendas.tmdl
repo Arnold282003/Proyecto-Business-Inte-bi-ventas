@@ -1,0 +1,91 @@
+table Tiendas
+	lineageTag: e3079797-8f73-45f5-8116-ddd909e60a62
+
+	column TiendaID
+		dataType: string
+		isHidden
+		lineageTag: ac1effd3-dbc9-4973-99ab-5643a935e015
+		summarizeBy: none
+		sourceColumn: TiendaID
+
+	column Tienda
+		dataType: string
+		lineageTag: 4b4038b5-94df-449e-b8b3-53b54f62a520
+		summarizeBy: none
+		sourceColumn: Tienda
+
+	column Ciudad
+		dataType: string
+		lineageTag: 4ffd6d1b-b97f-4a1d-ae0e-fc75fbbdb253
+		summarizeBy: none
+		sourceColumn: Ciudad
+
+	column Región
+		dataType: string
+		lineageTag: 93cd628f-79b0-47dd-acce-f17b8bbacd49
+		summarizeBy: none
+		sourceColumn: Región
+
+	column Canal
+		dataType: string
+		lineageTag: 4cb5415a-eaa4-4703-9638-272196b67766
+		summarizeBy: none
+		sourceColumn: Canal
+
+	column 'Fecha Apertura'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: e7ca059e-7307-42bf-937c-a2e2978d2d0e
+		summarizeBy: none
+		sourceColumn: Fecha Apertura
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Metros Cuadrados'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 8157b0ca-c9d8-46df-81db-0f920ab30e68
+		summarizeBy: none
+		sourceColumn: Metros Cuadrados
+
+	hierarchy 'Jerarquía Geográfica'
+		lineageTag: e7996e0f-c277-41a9-8a29-56ef68528332
+
+		level Región
+			lineageTag: ccc4913a-59c8-4833-bbef-725d9db41444
+			column: Región
+
+		level Ciudad
+			lineageTag: 42f3ad17-c4b4-45a6-878f-47c7b7340700
+			column: Ciudad
+
+		level Tienda
+			lineageTag: 64937418-e9b4-4a00-9559-4b151732d89c
+			column: Tienda
+
+	partition Tiendas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_tienda.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"tienda_id", type text},
+				        {"nombre", type text},
+				        {"ciudad", type text},
+				        {"region", type text},
+				        {"canal", type text},
+				        {"fecha_apertura", type date},
+				        {"metros_cuadrados", Int64.Type}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {
+				        {"tienda_id", "TiendaID"},
+				        {"nombre", "Tienda"},
+				        {"ciudad", "Ciudad"},
+				        {"region", "Región"},
+				        {"canal", "Canal"},
+				        {"fecha_apertura", "Fecha Apertura"},
+				        {"metros_cuadrados", "Metros Cuadrados"}})
+				in
+				    Renombrado
+

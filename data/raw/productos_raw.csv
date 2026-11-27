@@ -1,0 +1,169 @@
+id_producto,nombre,categoria,subcategoria,marca,precio_lista,costo_estandar
+P0001,Laptop Norvik LA-100,Tecnología,Laptops,Norvik,815.99,661.96
+P0002,Laptop Kaisen LA-107,Tecnología,Laptops,Kaisen,$572.99,494.24
+P0003,Laptop Vértice LA-114,tecnología,Laptops,,592.99,504.83
+P0004,Laptop Kaisen LA-121,Tecnología,Laptops,Kaisen,1344.99,1114.12
+P0005,Laptop Praxis LA-128,Tecnología,Laptops,Praxis,655.99,538.42
+P0006,Laptop Aurora LA-135,Tecnología,Laptops,Aurora,1214.99,1009.96
+P0007,Laptop Vértice LA-142,Tecnología,Laptops,Vértice,1406.99,"1173,24"
+P0008,Laptop Tecnix LA-149,Tecnología,Laptops,Tecnix,634.99,518.59
+P0009,Laptop Praxis LA-156,Tecnología,Laptops,Praxis,"$1,047.99",813.72
+P0010,Laptop Lumo LA-163,Tecnología,Laptops,Lumo,725.99,617.34
+P0011,Laptop Kaisen LA-170,Tecnología,Laptops,Kaisen,593.99,505.49
+P0012,Laptop Lumo LA-177,Tecnología,Laptops,Lumo,1033.99,839.00
+P0013,   Monitor Kaisen MO-100  ,Tecnología,Monitores,Kaisen,376.99,296.72
+P0014,Monitor Kaisen MO-107,Tecnología,Monitores,Kaisen,324.99,254.93
+P0015,Monitor Kaisen MO-114,tecnología,Monitores,Kaisen,$368.99,285.68
+P0016,Monitor Norvik MO-121,Tecnología,Monitores,Norvik,"365,99",293.44
+P0017,Monitor Norvik MO-128,Tecnología,Monitores,Norvik,$160.99,$130.67
+P0018,Monitor Lumo MO-135,Tecnología,Monitores,Lumo,280.99,224.33
+P0019,Monitor Praxis MO-142,Tecnología,Monitores,Praxis,278.99,"214,87"
+P0020,Monitor Praxis MO-149,Tecnología,Monitores,,239.99,184.44
+P0021,Monitor Orbita MO-156,Tecnología,Monitores,Orbita,186.99,$152.02
+P0022,Monitor Kaisen MO-163,Tecnología,Monitores,Kaisen,200.99,"155,31"
+P0023,Audífonos Praxis AU-100,Tecnología,Audio,Praxis,117.99,76.43
+P0024,Audífonos Kaisen AU-107,TECNOLOGÍA,Audio,Kaisen,$36.99,24.01
+P0025,Audífonos Kaisen AU-114,Tecnología,Audio,Kaisen,73.99,"48,22"
+P0026,Audífonos Vértice AU-121, Tecnología  ,Audio,Vértice,$35.99,22.63
+P0027,Audífonos Lumo AU-128,Tecnología,Audio,,50.99,32.74
+P0028,   Audífonos Aurora AU-135  ,Tecnología,Audio,Aurora,$30.99,20.86
+P0029,Audífonos Tecnix AU-142,Tecnología,Audio,Tecnix,128.99,83.77
+P0030,Audífonos Orbita AU-149,Tecnología,Audio,Orbita,154.99,96.34
+P0031,Audífonos Vértice AU-156,Tecnología,Audio,Vértice,30.99,20.10
+P0032,Audífonos Tecnix AU-163,Tecnologia,Audio,Tecnix,"39,99",25.16
+P0033,Accesorio Praxis AC-100,Tecnología,Accesorios,Praxis,61.99,32.12
+P0034,Accesorio Lumo AC-107, Tecnología  ,Accesorios,Lumo,23.99,12.46
+P0035,Accesorio Norvik AC-114,Tecnología,Accesorios,Norvik,10.99,5.67
+P0036,Accesorio Vértice AC-121,Tecnología,Accesorios,Vértice,26.99,13.47
+P0037,   Accesorio Vértice AC-128  ,Tecnología,Accesorios,Vértice,33.99,18.22
+P0038,Accesorio Norvik AC-135,Tecnología,Accesorios,Norvik,32.99,"18,29"
+P0039,Accesorio Tecnix AC-142,tecnología,Accesorios,Tecnix,76.99,41.99
+P0040,Accesorio Norvik AC-149,Tecnologia,Accesorios,Norvik,10.99,5.17
+P0041,Accesorio Aurora AC-156,Tecnología,Accesorios,Aurora,31.99,18.34
+P0042,   Accesorio Orbita AC-163  ,Tecnología,Accesorios,Orbita,"18,99",10.07
+P0043,Accesorio Tecnix AC-170,Tecnología,Accesorios,Tecnix,57.99,29.93
+P0044,Accesorio Norvik AC-177,tecnología,Accesorios,Norvik,30.99,17.41
+P0045,Accesorio Norvik AC-184,Tecnología,Accesorios,Norvik,39.99,19.03
+P0046,Accesorio Tecnix AC-191,Tecnología,Accesorios,Tecnix,10.99,5.85
+P0047,Accesorio Lumo AC-198,Tecnología,Accesorios,Lumo,30.99,14.47
+P0048,Accesorio Norvik AC-205,Tecnología,Accesorios,Norvik,$54.99,29.84
+P0049,   Electrodoméstico de cocina Vértice CO-100  ,Electrohogar,Cocina,Vértice,119.99,85.32
+P0050,Electrodoméstico de cocina Tecnix CO-107,Electrohogar,Cocina,Tecnix,51.99,37.50
+P0051,Electrodoméstico de cocina Orbita CO-114,Electrohogar,Cocina,Orbita,292.99,196.46
+P0052,Electrodoméstico de cocina Orbita CO-121,Electrohogar,Cocina,Orbita,294.99,207.34
+P0053,Electrodoméstico de cocina Norvik CO-128,electrohogar,Cocina,Norvik,169.99,115.99
+P0054,   Electrodoméstico de cocina Kaisen CO-135  ,Electrohogar,Cocina,Kaisen,207.99,146.72
+P0055,   Electrodoméstico de cocina Orbita CO-142  ,Electrohogar,Cocina,Orbita,46.99,31.34
+P0056,Electrodoméstico de cocina Lumo CO-149,Electrohogar,Cocina,Lumo,"53,99",36.36
+P0057,Electrodoméstico de cocina Tecnix CO-156,Electrohogar,Cocina,Tecnix,222.99,160.52
+P0058,Electrodoméstico de cocina Tecnix CO-163,Electrohogar,Cocina,Tecnix,$48.99,34.37
+P0059,Electrodoméstico de cocina Tecnix CO-170,Electrohogar,Cocina,Tecnix,$175.99,"133,97"
+P0060,Electrodoméstico de cocina Lumo CO-177,Electrohogar,Cocina,Lumo,182.99,135.50
+P0061,Aspiradora Kaisen LI-100,Electrohogar,Limpieza,Kaisen,257.99,194.31
+P0062,   Aspiradora Kaisen LI-107  ,Electrohogar,Limpieza,Kaisen,76.99,54.49
+P0063,   Aspiradora Orbita LI-114  , Electrohogar  ,Limpieza,Orbita,"161,99",114.45
+P0064,Aspiradora Tecnix LI-121,ELECTROHOGAR,Limpieza,Tecnix,107.99,79.63
+P0065,Aspiradora Praxis LI-128,electrohogar,Limpieza,Praxis,217.99,162.86
+P0066,Aspiradora Praxis LI-135,Electrohogar,Limpieza,Praxis,140.99,92.64
+P0067,Aspiradora Lumo LI-142,Electrohogar,Limpieza,,308.99,233.78
+P0068,Aspiradora Orbita LI-149,Electrohogar,Limpieza,Orbita,61.99,42.76
+P0069,Ventilador/Calefactor Tecnix CL-100,Electrohogar,Climatización,Tecnix,79.99,58.72
+P0070,Ventilador/Calefactor Kaisen CL-107,Electrohogar,Climatización,Kaisen,375.99,253.69
+P0071,Ventilador/Calefactor Norvik CL-114,Electrohogar,Climatización,Norvik,127.99,93.73
+P0072,Ventilador/Calefactor Tecnix CL-121,Electrohogar,Climatización,Tecnix,136.99,92.71
+P0073,Ventilador/Calefactor Orbita CL-128,Electrohogar,Climatización,Orbita,331.99,218.24
+P0074,Ventilador/Calefactor Vértice CL-135,Electrohogar,Climatización,Vértice,192.99,"139,23"
+P0075,Ventilador/Calefactor Tecnix CL-142,Electrohogar,Climatización,Tecnix,63.99,45.47
+P0076,Ventilador/Calefactor Tecnix CL-149,Electrohogar,Climatización,Tecnix,89.99,65.99
+P0077,Silla Praxis SI-100,Muebles,Sillas,Praxis,$60.99,36.24
+P0078,Silla Norvik SI-107,Muebles,Sillas,Norvik,160.99,92.52
+P0079,Silla Kaisen SI-114,Muebles,Sillas,Kaisen,137.99,$82.79
+P0080,Silla Tecnix SI-121,Muebles,Sillas,Tecnix,59.99,36.14
+P0081,Silla Vértice SI-128,Muebles,Sillas,Vértice,116.99,72.43
+P0082,Silla Praxis SI-135,Muebles,Sillas,Praxis,250.99,148.95
+P0083,Silla Vértice SI-142,Muebles,Sillas,Vértice,255.99,150.69
+P0084,Silla Norvik SI-149,Muebles,Sillas,Norvik,$236.99,140.63
+P0085,Silla Praxis SI-156,Muebles,Sillas,Praxis,69.99,42.43
+P0086,Silla Kaisen SI-163,Muebles,Sillas,Kaisen,261.99,174.00
+P0087,Escritorio Vértice ES-100,Muebles,Escritorios,Vértice,136.99,88.95
+P0088,Escritorio Vértice ES-107,Muebles,Escritorios,Vértice,172.99,103.24
+P0089,Escritorio Praxis ES-114,Muebles,Escritorios,Praxis,149.99,96.22
+P0090,Escritorio Tecnix ES-121,Muebles,Escritorios,Tecnix,142.99,86.87
+P0091,Escritorio Kaisen ES-128,Muebles,Escritorios,Kaisen,149.99,"94,35"
+P0092,Escritorio Aurora ES-135,MUEBLES,Escritorios,Aurora,249.99,154.82
+P0093,Escritorio Kaisen ES-142,Muebles,Escritorios,Kaisen,"140,99",86.75
+P0094,Escritorio Vértice ES-149,Muebles,Escritorios,Vértice,266.99,172.15
+P0095,Estantería Vértice AL-100,Muebles,Almacenamiento,Vértice,146.99,88.45
+P0096,Estantería Norvik AL-107,Muebles,Almacenamiento,Norvik,50.99,33.11
+P0097,Estantería Aurora AL-114,Muebles,Almacenamiento,Aurora,162.99,103.90
+P0098,Estantería Praxis AL-121,muebles,Almacenamiento,Praxis,62.99,40.97
+P0099,Estantería Praxis AL-128,Muebles,Almacenamiento,Praxis,53.99,31.91
+P0100,Estantería Praxis AL-135,Muebles,Almacenamiento,Praxis,91.99,56.33
+P0101,Estantería Orbita AL-142, Muebles  ,Almacenamiento,Orbita,96.99,65.14
+P0102,Estantería Kaisen AL-149,Muebles,Almacenamiento,Kaisen,49.99,32.97
+P0103,Lámpara Aurora IL-100,Hogar y Decoracion,Iluminación,Aurora,$33.99,17.48
+P0104,Lámpara Vértice IL-107,Hogar y Decoración,Iluminación,Vértice,28.99,14.33
+P0105,   Lámpara Vértice IL-114  ,Hogar y Decoración,Iluminación,Vértice,30.99,15.61
+P0106,Lámpara Tecnix IL-121,Hogar y Decoración,Iluminación,Tecnix,18.99,9.02
+P0107,Lámpara Vértice IL-128,hogar y decoración,Iluminación,Vértice,"66,99",34.74
+P0108,Lámpara Aurora IL-135,HOGAR Y DECORACIÓN,Iluminación,Aurora,74.99,35.91
+P0109,   Lámpara Vértice IL-142  ,Hogar y Decoración,Iluminación,Vértice,64.99,31.13
+P0110,Lámpara Orbita IL-149,Hogar y Decoracion,Iluminación,Orbita,86.99,43.94
+P0111,Lámpara Aurora IL-156,Hogar y Decoración,Iluminación,Aurora,"60,99",30.33
+P0112,Lámpara Praxis IL-163,Hogar y Decoración,Iluminación,Praxis,81.99,43.56
+P0113,Textil Tecnix TE-100,Hogar y Decoración,Textiles,Tecnix,18.99,8.87
+P0114,Textil Aurora TE-107,Hogar y Decoración,Textiles,Aurora,12.99,6.99
+P0115,Textil Vértice TE-114,Hogar y Decoración,Textiles,Vértice,59.99,27.74
+P0116,Textil Tecnix TE-121,Hogar y Decoración,Textiles,Tecnix,$11.99,5.69
+P0117,Textil Lumo TE-128,Hogar y Decoración,Textiles,Lumo,13.99,6.65
+P0118,Textil Lumo TE-135,Hogar y Decoración,Textiles,Lumo,69.99,32.68
+P0119,Textil Norvik TE-142,Hogar y Decoración,Textiles,Norvik,10.99,5.82
+P0120,Textil Norvik TE-149,Hogar y Decoración,Textiles,Norvik,16.99,9.15
+P0121,Textil Vértice TE-156,Hogar y Decoracion,Textiles,Vértice,72.99,$34.67
+P0122,Textil Kaisen TE-163,Hogar y Decoración,Textiles,Kaisen,59.99,28.90
+P0123,Adorno Praxis DE-100,Hogar y Decoración,Decoración,,53.99,25.10
+P0124,Adorno Vértice DE-107,Hogar y Decoración,Decoración,Vértice,$11.99,5.50
+P0125,Adorno Praxis DE-114,Hogar y Decoración,Decoración,Praxis,30.99,13.64
+P0126,Adorno Orbita DE-121,Hogar y Decoración,Decoración,Orbita,"8,80","3,99"
+P0127,Adorno Aurora DE-128,Hogar y Decoración,Decoración,Aurora,9.82,4.55
+P0128,Adorno Lumo DE-135,Hogar y Decoración,Decoración,Lumo,21.99,9.66
+P0129,Adorno Kaisen DE-142,Hogar y Decoración,Decoración,Kaisen,10.99,"4,58"
+P0130,Adorno Praxis DE-149, Hogar y Decoración  ,Decoración,Praxis,28.99,12.27
+P0131,Adorno Aurora DE-156,Hogar y Decoración,Decoración,Aurora,"10,99",4.98
+P0132,Adorno Orbita DE-163,Hogar y Decoración,Decoración,,"22,99",9.15
+P0133,   Set de papelería Orbita PA-100  ,Oficina y Papelería,Papelería,Orbita,5.93,3.39
+P0134,Set de papelería Tecnix PA-107,Oficina y Papelería,Papelería,Tecnix,11.99,6.50
+P0135,Set de papelería Kaisen PA-114,Oficina y Papelería,Papelería,Kaisen,10.99,6.35
+P0136,Set de papelería Lumo PA-121, Oficina y Papelería  ,Papelería,,7.64,3.83
+P0137,Set de papelería Norvik PA-128,oficina y papelería,Papelería,Norvik,$10.99,6.16
+P0138,   Set de papelería Praxis PA-135  ,Oficina y Papelería,Papelería,Praxis,12.99,6.94
+P0139,Set de papelería Tecnix PA-142,Oficina y Papelería,Papelería,Tecnix,7.86,4.32
+P0140,Set de papelería Praxis PA-149,Oficina y Papelería,Papelería,Praxis,9.43,4.85
+P0141,Set de papelería Lumo PA-156,Oficina y Papelería,Papelería,Lumo,$9.24,5.12
+P0142,Set de papelería Orbita PA-163,OFICINA Y PAPELERÍA,Papelería,Orbita,6.06,3.46
+P0143,   Set de papelería Kaisen PA-170  ,Oficina y Papelería,Papelería,Kaisen,3.40,1.89
+P0144,Set de papelería Kaisen PA-177,Oficina y Papelería,Papelería,Kaisen,4.42,2.33
+P0145,Set de papelería Orbita PA-184,Oficina y Papelería,Papelería,,18.99,11.15
+P0146,Set de papelería Norvik PA-191,Oficina y Papelería,Papelería,Norvik,4.23,2.40
+P0147,Organizador Praxis OR-100,Oficina y Papelería,Organización,Praxis,43.99,21.09
+P0148,Organizador Tecnix OR-107,Oficina y Papelería,Organización,Tecnix,9.99,$5.28
+P0149,Organizador Kaisen OR-114,Oficina y Papelería,Organización,Kaisen,20.99,$11.38
+P0150,Organizador Aurora OR-121,Oficina y Papelería,Organización,Aurora,$15.99,"8,37"
+P0151,Organizador Aurora OR-128,OFICINA Y PAPELERÍA,Organización,Aurora,46.99,26.51
+P0152,Organizador Kaisen OR-135,Oficina y Papelería,Organización,Kaisen,46.99,25.60
+P0153,Organizador Kaisen OR-142,Oficina y Papelería,Organización,Kaisen,5.99,"3,21"
+P0154,Organizador Aurora OR-149,Oficina y Papelería,Organización,Aurora,13.99,7.68
+P0155,Organizador Lumo OR-156,Oficina y Papelería,Organización,Lumo,5.53,3.20
+P0156,Organizador Orbita OR-163,OFICINA Y PAPELERÍA,Organización,Orbita,14.99,7.66
+P0157,   Impresora Norvik IM-100  , Oficina y Papelería  ,Impresión,Norvik,"98,99",79.26
+P0158,Impresora Norvik IM-107,Oficina y Papelería,Impresión,Norvik,175.99,138.39
+P0159,Impresora Praxis IM-114,Oficina y Papelería,Impresión,Praxis,117.99,89.95
+P0160,Impresora Norvik IM-121,Oficina y Papelería,Impresión,Norvik,231.99,177.72
+P0161,Impresora Vértice IM-128, Oficina y Papelería  ,Impresión,Vértice,142.99,112.63
+P0162,Impresora Kaisen IM-135,Oficina y Papelería,Impresión,Kaisen,233.99,189.79
+P0163,Impresora Norvik IM-142,Oficina y Papelería,Impresión,Norvik,"257,99",200.90
+P0164,   Impresora Aurora IM-149  ,Oficina y Papelería,Impresión,Aurora,$112.99,"86,04"
+P0098,Estantería Praxis AL-121,muebles,Almacenamiento,Praxis,62.99,40.97
+P0144,Set de papelería Kaisen PA-177,Oficina y Papelería,Papelería,Kaisen,4.42,2.33
+P0070,Ventilador/Calefactor Kaisen CL-107,Electrohogar,Climatización,Kaisen,375.99,253.69
+P0067,Aspiradora Lumo LI-142,Electrohogar,Limpieza,,308.99,233.78

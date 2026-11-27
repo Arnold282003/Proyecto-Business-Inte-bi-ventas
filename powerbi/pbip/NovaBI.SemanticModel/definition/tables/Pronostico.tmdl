@@ -1,0 +1,82 @@
+table Pronostico
+	lineageTag: f1af4a14-859c-4ead-a146-74905c7e2b28
+
+	column 'Mes Pronóstico'
+		dataType: dateTime
+		formatString: mm/yyyy
+		lineageTag: 4e139fa0-af4e-4bfc-99e8-e9ed4155ec3c
+		summarizeBy: none
+		sourceColumn: Mes Pronóstico
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Tipo
+		dataType: string
+		lineageTag: 947d3cf2-8a0d-4db8-a32e-be3afe845225
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column 'Ventas Reales'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 0aba6253-e35a-42f2-8f56-942fdfbc71c9
+		summarizeBy: none
+		sourceColumn: Ventas Reales
+
+	column Pronóstico
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 4543e46a-f93f-4032-b6f2-3a38d32d8068
+		summarizeBy: none
+		sourceColumn: Pronóstico
+
+	column 'Límite Inferior'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 1f00758a-1113-4395-ac08-1b734914f4f6
+		summarizeBy: none
+		sourceColumn: Límite Inferior
+
+	column 'Límite Superior'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 0a403771-e959-4f42-ab9f-951454cb0464
+		summarizeBy: none
+		sourceColumn: Límite Superior
+
+	column Modelo
+		dataType: string
+		lineageTag: 795028a0-10d1-4b14-9910-20487dca4fe4
+		summarizeBy: none
+		sourceColumn: Modelo
+
+	partition Pronostico = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "pronostico_ventas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"fecha_mes", type date},
+				        {"tipo", type text},
+				        {"ventas_reales", type number},
+				        {"pronostico", type number},
+				        {"limite_inferior", type number},
+				        {"limite_superior", type number},
+				        {"modelo", type text}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {
+				        {"fecha_mes", "Mes Pronóstico"},
+				        {"tipo", "Tipo"},
+				        {"ventas_reales", "Ventas Reales"},
+				        {"pronostico", "Pronóstico"},
+				        {"limite_inferior", "Límite Inferior"},
+				        {"limite_superior", "Límite Superior"},
+				        {"modelo", "Modelo"}})
+				in
+				    Renombrado
+

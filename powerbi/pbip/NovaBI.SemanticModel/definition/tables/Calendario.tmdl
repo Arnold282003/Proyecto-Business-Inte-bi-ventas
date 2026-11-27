@@ -1,0 +1,166 @@
+table Calendario
+	lineageTag: de33699d-75b6-403b-b60d-86c988a963b8
+	dataCategory: Time
+
+	column Fecha
+		dataType: dateTime
+		isKey
+		formatString: Long Date
+		lineageTag: df2b9f69-8cf8-4cb9-9378-2ee308e26457
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FechaKey
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 412bd0fc-3a6a-4ae6-954f-484287f8f995
+		summarizeBy: none
+		sourceColumn: FechaKey
+
+	column Año
+		dataType: int64
+		formatString: 0
+		lineageTag: 11f785f1-bf23-482d-b935-870e0717f1ee
+		summarizeBy: none
+		sourceColumn: Año
+
+	column 'Num Trimestre'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 671e6b49-5bd7-4cd5-bc71-6c17f12e45b1
+		summarizeBy: none
+		sourceColumn: Num Trimestre
+
+	column Trimestre
+		dataType: string
+		lineageTag: 4cf6d769-4367-460d-acff-b1cbcd7d1abe
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column 'Num Mes'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: fe324eca-704a-426e-882c-e89bd7b6bb44
+		summarizeBy: none
+		sourceColumn: Num Mes
+
+	column Mes
+		dataType: string
+		lineageTag: 5594ae77-fbd2-43f8-965d-ba23ae85d442
+		summarizeBy: none
+		sourceColumn: Mes
+		sortByColumn: 'Num Mes'
+
+	column 'Mes Corto'
+		dataType: string
+		lineageTag: dfef2516-c0b2-49d8-89ac-c0f36abd4be8
+		summarizeBy: none
+		sourceColumn: Mes Corto
+		sortByColumn: 'Num Mes'
+
+	column 'Año Mes'
+		dataType: string
+		lineageTag: f90ad680-77da-47ab-84f3-04efc3f2e909
+		summarizeBy: none
+		sourceColumn: Año Mes
+
+	column 'Semana ISO'
+		dataType: int64
+		formatString: 0
+		lineageTag: e8c1b993-9221-4f11-b5f4-1dfd698c6d6b
+		summarizeBy: none
+		sourceColumn: Semana ISO
+
+	column Día
+		dataType: int64
+		formatString: 0
+		lineageTag: 37c7bc16-5e24-4beb-aa93-9004d32c724b
+		summarizeBy: none
+		sourceColumn: Día
+
+	column 'Num Día Semana'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 98f6b1c9-d7ae-4005-ae6b-fe1c3b6e16d2
+		summarizeBy: none
+		sourceColumn: Num Día Semana
+
+	column 'Día Semana'
+		dataType: string
+		lineageTag: 9a79947a-d622-413e-b443-4944699c66c1
+		summarizeBy: none
+		sourceColumn: Día Semana
+		sortByColumn: 'Num Día Semana'
+
+	column 'Es Fin de Semana'
+		dataType: int64
+		formatString: 0
+		lineageTag: 7992dfeb-cee8-444d-a6e6-0cec270a266c
+		summarizeBy: none
+		sourceColumn: Es Fin de Semana
+
+	hierarchy 'Jerarquía Fecha'
+		lineageTag: 0b29ba68-eeed-4b1a-a816-3b3161cb4291
+
+		level Año
+			lineageTag: 7f0752ad-d429-4bdb-95fb-8cd1e69bb033
+			column: Año
+
+		level Trimestre
+			lineageTag: 26e429a9-9de2-46ed-9720-b2e5729f817f
+			column: Trimestre
+
+		level Mes
+			lineageTag: 8dc7029f-ed26-4600-abaf-0abe9845ecad
+			column: Mes
+
+		level Fecha
+			lineageTag: f28a0fae-949c-49f5-af35-c22e98f610bb
+			column: Fecha
+
+	partition Calendario = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_fecha.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"fecha", type date},
+				        {"fecha_key", Int64.Type},
+				        {"anio", Int64.Type},
+				        {"trimestre", Int64.Type},
+				        {"nombre_trimestre", type text},
+				        {"mes", Int64.Type},
+				        {"nombre_mes", type text},
+				        {"mes_corto", type text},
+				        {"anio_mes", type text},
+				        {"semana_iso", Int64.Type},
+				        {"dia", Int64.Type},
+				        {"dia_semana", Int64.Type},
+				        {"nombre_dia", type text},
+				        {"es_fin_semana", Int64.Type}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {
+				        {"fecha", "Fecha"},
+				        {"fecha_key", "FechaKey"},
+				        {"anio", "Año"},
+				        {"trimestre", "Num Trimestre"},
+				        {"nombre_trimestre", "Trimestre"},
+				        {"mes", "Num Mes"},
+				        {"nombre_mes", "Mes"},
+				        {"mes_corto", "Mes Corto"},
+				        {"anio_mes", "Año Mes"},
+				        {"semana_iso", "Semana ISO"},
+				        {"dia", "Día"},
+				        {"dia_semana", "Num Día Semana"},
+				        {"nombre_dia", "Día Semana"},
+				        {"es_fin_semana", "Es Fin de Semana"}})
+				in
+				    Renombrado
+

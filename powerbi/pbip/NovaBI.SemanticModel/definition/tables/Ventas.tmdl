@@ -1,0 +1,178 @@
+table Ventas
+	lineageTag: a73da381-887c-4633-9564-048888dd3ade
+
+	column VentaID
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c3a8c166-9e0b-40d9-a4fb-5ecb534138ba
+		summarizeBy: none
+		sourceColumn: VentaID
+
+	column PedidoID
+		dataType: string
+		isHidden
+		lineageTag: 97b0d6c1-0c71-43d5-a4f5-683c9a86a930
+		summarizeBy: none
+		sourceColumn: PedidoID
+
+	column Fecha
+		dataType: dateTime
+		isHidden
+		formatString: Long Date
+		lineageTag: 8f1dd779-41c3-42c6-97c5-9e1736e80812
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ClienteID
+		dataType: string
+		isHidden
+		lineageTag: 8bb3db02-c282-4702-863c-e6363fda79a2
+		summarizeBy: none
+		sourceColumn: ClienteID
+
+	column ProductoID
+		dataType: string
+		isHidden
+		lineageTag: c98afcff-96f5-4ad9-ad44-0f90442ad415
+		summarizeBy: none
+		sourceColumn: ProductoID
+
+	column TiendaID
+		dataType: string
+		isHidden
+		lineageTag: fc93eeed-60aa-4101-a638-c82c635e9d2b
+		summarizeBy: none
+		sourceColumn: TiendaID
+
+	column Cantidad
+		dataType: int64
+		isHidden
+		formatString: #,0
+		lineageTag: 48f4be0a-7c31-415e-a70d-4b6c19a37598
+		summarizeBy: none
+		sourceColumn: Cantidad
+
+	column 'Precio Unitario'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 02f6d597-e006-4bb9-a63e-687fd467ec80
+		summarizeBy: none
+		sourceColumn: Precio Unitario
+
+	column 'Descuento %'
+		dataType: double
+		formatString: 0 %
+		lineageTag: cdbd4da6-353f-4a47-a7ef-50aa1310a1dc
+		summarizeBy: none
+		sourceColumn: Descuento %
+
+	column 'Costo Unitario'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 37090b29-bf05-4987-a2eb-8a979f4ad350
+		summarizeBy: none
+		sourceColumn: Costo Unitario
+
+	column 'Venta Bruta'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: f457267d-c012-4a01-ab75-43a4777786a8
+		summarizeBy: none
+		sourceColumn: Venta Bruta
+
+	column 'Descuento Monto'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: 8f07b66e-362a-47db-8787-5ba7dfb25ab1
+		summarizeBy: none
+		sourceColumn: Descuento Monto
+
+	column 'Venta Neta'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: de4c0bc7-d7ed-4460-a89f-193f45f56c84
+		summarizeBy: none
+		sourceColumn: Venta Neta
+
+	column 'Costo Total'
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: a14ef291-8a73-4b97-9db8-3b9bbb92d5ce
+		summarizeBy: none
+		sourceColumn: Costo Total
+
+	column Margen
+		dataType: double
+		isHidden
+		formatString: #,0.00
+		lineageTag: eb184544-1537-47a2-9ec1-d01aca5496e2
+		summarizeBy: none
+		sourceColumn: Margen
+
+	column 'Costo Imputado'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2355a577-0de7-4b56-b3fb-4a83bb40feec
+		summarizeBy: none
+		sourceColumn: Costo Imputado
+
+	column 'Meses desde Primera Compra' = DATEDIFF ( RELATED ( Clientes[Primera Compra] ), Ventas[Fecha], MONTH )
+		dataType: int64
+		formatString: 0
+		lineageTag: 673eaa41-418d-4635-afb7-f97e426abc92
+		summarizeBy: none
+
+	partition Ventas = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "fact_ventas.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"venta_id", Int64.Type},
+				        {"pedido_id", type text},
+				        {"fecha", type date},
+				        {"cliente_id", type text},
+				        {"producto_id", type text},
+				        {"tienda_id", type text},
+				        {"cantidad", Int64.Type},
+				        {"precio_unitario", type number},
+				        {"descuento_pct", type number},
+				        {"costo_unitario", type number},
+				        {"venta_bruta", type number},
+				        {"descuento_monto", type number},
+				        {"venta_neta", type number},
+				        {"costo_total", type number},
+				        {"margen", type number},
+				        {"costo_imputado", Int64.Type}}, "en-US"),
+				    Renombrado = Table.RenameColumns(Tipos, {
+				        {"venta_id", "VentaID"},
+				        {"pedido_id", "PedidoID"},
+				        {"fecha", "Fecha"},
+				        {"cliente_id", "ClienteID"},
+				        {"producto_id", "ProductoID"},
+				        {"tienda_id", "TiendaID"},
+				        {"cantidad", "Cantidad"},
+				        {"precio_unitario", "Precio Unitario"},
+				        {"descuento_pct", "Descuento %"},
+				        {"costo_unitario", "Costo Unitario"},
+				        {"venta_bruta", "Venta Bruta"},
+				        {"descuento_monto", "Descuento Monto"},
+				        {"venta_neta", "Venta Neta"},
+				        {"costo_total", "Costo Total"},
+				        {"margen", "Margen"},
+				        {"costo_imputado", "Costo Imputado"}})
+				in
+				    Renombrado
+

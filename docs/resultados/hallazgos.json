@@ -1,0 +1,271 @@
+{
+  "total": {
+    "ventas_netas": 10712291.99,
+    "margen": 2753745.12,
+    "margen_pct": 25.71,
+    "pedidos": 39484,
+    "lineas": 80405,
+    "clientes": 3862,
+    "descuento_monto": 704500.28
+  },
+  "anual": {
+    "2023": {
+      "ventas_netas": 3020768.55,
+      "margen": 801299.17,
+      "venta_bruta": 3213636.57,
+      "descuento": 192868.02,
+      "unidades": 43356.0,
+      "pedidos": 11448.0,
+      "clientes": 1975.0,
+      "margen_pct": 26.53,
+      "descuento_pct": 6.0,
+      "ticket_promedio": 263.87
+    },
+    "2024": {
+      "ventas_netas": 3630419.86,
+      "margen": 944069.21,
+      "venta_bruta": 3870282.63,
+      "descuento": 239862.77,
+      "unidades": 50167.0,
+      "pedidos": 13360.0,
+      "clientes": 2101.0,
+      "margen_pct": 26.0,
+      "descuento_pct": 6.2,
+      "ticket_promedio": 271.74
+    },
+    "2025": {
+      "ventas_netas": 4061103.58,
+      "margen": 1008376.74,
+      "venta_bruta": 4332873.07,
+      "descuento": 271769.49,
+      "unidades": 54589.0,
+      "pedidos": 14676.0,
+      "clientes": 2143.0,
+      "margen_pct": 24.83,
+      "descuento_pct": 6.27,
+      "ticket_promedio": 276.72
+    }
+  },
+  "crecimiento": {
+    "ventas_2024": 20.18,
+    "ventas_2025": 11.86,
+    "margen_2024": 17.82,
+    "margen_2025": 6.81,
+    "pedidos_2025": 9.85,
+    "ticket_2025": 1.83,
+    "comparable_2025": 10.2
+  },
+  "categoria_2025": {
+    "Electrohogar": {
+      "ventas_netas": 704187.77,
+      "participacion_pct": 17.34,
+      "participacion_margen_pct": 17.29,
+      "margen_pct": 24.75
+    },
+    "Hogar y Decoración": {
+      "ventas_netas": 328632.69,
+      "participacion_pct": 8.09,
+      "participacion_margen_pct": 15.9,
+      "margen_pct": 48.79
+    },
+    "Muebles": {
+      "ventas_netas": 570345.42,
+      "participacion_pct": 14.04,
+      "participacion_margen_pct": 18.98,
+      "margen_pct": 33.56
+    },
+    "Oficina y Papelería": {
+      "ventas_netas": 419710.95,
+      "participacion_pct": 10.33,
+      "participacion_margen_pct": 12.37,
+      "margen_pct": 29.72
+    },
+    "Tecnología": {
+      "ventas_netas": 2038226.75,
+      "participacion_pct": 50.19,
+      "participacion_margen_pct": 35.46,
+      "margen_pct": 17.54
+    }
+  },
+  "categoria_total": {
+    "Electrohogar": {
+      "ventas_netas": 1826803.98,
+      "margen_pct": 24.91
+    },
+    "Hogar y Decoración": {
+      "ventas_netas": 868431.19,
+      "margen_pct": 49.02
+    },
+    "Muebles": {
+      "ventas_netas": 1576903.8,
+      "margen_pct": 33.8
+    },
+    "Oficina y Papelería": {
+      "ventas_netas": 1135826.55,
+      "margen_pct": 29.73
+    },
+    "Tecnología": {
+      "ventas_netas": 5304326.47,
+      "margen_pct": 18.89
+    }
+  },
+  "margen_tecnologia_por_anio": {
+    "2023": 20.17,
+    "2024": 19.38,
+    "2025": 17.54
+  },
+  "canal": {
+    "2023|Online": {
+      "ventas_netas": 725951.13,
+      "participacion_pct": 24.03,
+      "margen_pct": 26.51,
+      "descuento_pct": 6.63
+    },
+    "2023|Tienda física": {
+      "ventas_netas": 2294817.42,
+      "participacion_pct": 75.97,
+      "margen_pct": 26.53,
+      "descuento_pct": 5.8
+    },
+    "2024|Online": {
+      "ventas_netas": 1108441.51,
+      "participacion_pct": 30.53,
+      "margen_pct": 25.86,
+      "descuento_pct": 6.81
+    },
+    "2024|Tienda física": {
+      "ventas_netas": 2521978.35,
+      "participacion_pct": 69.47,
+      "margen_pct": 26.07,
+      "descuento_pct": 5.93
+    },
+    "2025|Online": {
+      "ventas_netas": 1483466.85,
+      "participacion_pct": 36.53,
+      "margen_pct": 24.42,
+      "descuento_pct": 7.02
+    },
+    "2025|Tienda física": {
+      "ventas_netas": 2577636.73,
+      "participacion_pct": 63.47,
+      "margen_pct": 25.06,
+      "descuento_pct": 5.84
+    }
+  },
+  "region": {
+    "Centro": {
+      "ventas_2025": 1788111.09,
+      "crec_2025": 16.11
+    },
+    "Norte": {
+      "ventas_2025": 1150101.01,
+      "crec_2025": 12.22
+    },
+    "Oriente": {
+      "ventas_2025": 403989.05,
+      "crec_2025": 6.42
+    },
+    "Sur": {
+      "ventas_2025": 718902.43,
+      "crec_2025": 4.82
+    }
+  },
+  "descuento": {
+    "0": {
+      "lineas": 39044.0,
+      "ventas_netas": 5448394.85,
+      "margen": 1655936.44,
+      "pct_lineas_perdida": 0.0,
+      "margen_pct": 30.39
+    },
+    "5": {
+      "lineas": 11945.0,
+      "ventas_netas": 1613426.62,
+      "margen": 426802.56,
+      "pct_lineas_perdida": 0.0,
+      "margen_pct": 26.45
+    },
+    "10": {
+      "lineas": 14129.0,
+      "ventas_netas": 1832885.51,
+      "margen": 415443.87,
+      "pct_lineas_perdida": 0.0,
+      "margen_pct": 22.67
+    },
+    "15": {
+      "lineas": 8498.0,
+      "ventas_netas": 1051979.41,
+      "margen": 189447.2,
+      "pct_lineas_perdida": 1.38,
+      "margen_pct": 18.01
+    },
+    "20": {
+      "lineas": 4648.0,
+      "ventas_netas": 547973.64,
+      "margen": 65991.41,
+      "pct_lineas_perdida": 6.82,
+      "margen_pct": 12.04
+    },
+    "30": {
+      "lineas": 2141.0,
+      "ventas_netas": 217631.96,
+      "margen": 123.64,
+      "pct_lineas_perdida": 20.08,
+      "margen_pct": 0.06
+    }
+  },
+  "estacionalidad": {
+    "pct_ventas_nov_dic": {
+      "2023": 22.59,
+      "2024": 22.78,
+      "2025": 22.92
+    },
+    "mejor_mes": "2025-12",
+    "mejor_mes_ventas": 488539.89,
+    "peor_mes": "2023-02",
+    "peor_mes_ventas": 176179.64
+  },
+  "top_producto": {
+    "nombre": "Laptop Kaisen LA-121",
+    "ventas_netas": 576351.9,
+    "margen_pct": 9.86
+  },
+  "pct_ventas_top10_productos": 26.9,
+  "pareto": {
+    "clientes_compradores": 3862,
+    "clientes_para_80pct": 1137,
+    "pct_clientes_para_80pct": 29.44,
+    "pct_ventas_top_20pct_clientes": 69.43
+  },
+  "margen_2025_vs_2024": {
+    "cambio_total_pp": -1.17,
+    "efecto_tasa_pp": -1.06,
+    "efecto_mezcla_pp": -0.11,
+    "efecto_tasa_tecnologia_pp": -0.92,
+    "descuento_tecnologia_2024": 6.4,
+    "descuento_tecnologia_2025": 6.39
+  },
+  "oriente_por_tienda": {
+    "T12": {
+      "2023": 228464.34,
+      "2024": 194282.78,
+      "2025": 124554.31
+    },
+    "T13": {
+      "2023": 0.0,
+      "2024": 68058.13,
+      "2025": 135406.38
+    },
+    "T17": {
+      "2023": 68067.0,
+      "2024": 117281.94,
+      "2025": 144028.36
+    }
+  },
+  "cohortes_2024": {
+    "mes_1": 33.44,
+    "mes_3": 33.39,
+    "mes_6": 28.9,
+    "mes_12": 21.88
+  }
+}

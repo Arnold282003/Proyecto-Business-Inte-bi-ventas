@@ -1,0 +1,7 @@
+segmento_rfm,clientes,tasa_recompra,venta_futura_media,venta_futura_total,lift,pct_venta_futura
+Campeones,759,0.7918,1781.7167,1352322.98,2.3003,0.736
+Leales,684,0.4181,378.6242,258978.94,1.2147,0.141
+Recientes,345,0.571,545.909,188338.6,1.6588,0.1025
+Necesitan atención,267,0.2322,97.3701,25997.81,0.6746,0.0142
+En riesgo,612,0.0131,3.5775,2189.41,0.038,0.0012
+Hibernando,758,0.033,12.4714,9453.3,0.0958,0.0051

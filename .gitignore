@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Bases de datos (se regeneran con: python sql/sqlite/run_sqlite.py)
+*.db
+*.sqlite
+
+# Secretos
+.env
+*.pgpass
+
+# Power BI: caché y ajustes locales
+**/.pbi/
+*.pbit.bak
+~$*
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

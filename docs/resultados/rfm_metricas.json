@@ -1,0 +1,10 @@
+{
+  "fecha_corte_validacion": "2025-06-30",
+  "ventana_futura": "2025-07-01 a 2025-12-31",
+  "clientes_evaluados": 3425,
+  "tasa_recompra_base": 0.3442,
+  "auc_puntaje_rfm": 0.7827,
+  "auc_solo_recencia": 0.9154,
+  "auc_solo_frecuencia": 0.6585,
+  "pct_venta_futura_top20_rfm": 0.6629
+}

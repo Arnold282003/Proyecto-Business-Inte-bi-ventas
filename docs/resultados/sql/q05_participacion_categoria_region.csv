@@ -1,0 +1,21 @@
+region,categoria,ventas_netas,pct_en_region,pct_total
+Centro,Tecnología,2275172.49,49.01,21.24
+Centro,Electrohogar,808318.74,17.41,7.55
+Centro,Muebles,681329.48,14.68,6.36
+Centro,Oficina y Papelería,498597.58,10.74,4.65
+Centro,Hogar y Decoración,378847.0,8.16,3.54
+Norte,Tecnología,1474063.34,50.04,13.76
+Norte,Electrohogar,478237.77,16.24,4.46
+Norte,Muebles,448528.11,15.23,4.19
+Norte,Oficina y Papelería,308543.89,10.47,2.88
+Norte,Hogar y Decoración,236328.1,8.02,2.21
+Oriente,Tecnología,545390.42,50.49,5.09
+Oriente,Electrohogar,173999.54,16.11,1.62
+Oriente,Muebles,165892.63,15.36,1.55
+Oriente,Oficina y Papelería,110803.91,10.26,1.03
+Oriente,Hogar y Decoración,84056.74,7.78,0.78
+Sur,Tecnología,1009700.22,49.39,9.43
+Sur,Electrohogar,366247.93,17.92,3.42
+Sur,Muebles,281153.58,13.75,2.62
+Sur,Oficina y Papelería,217881.17,10.66,2.03
+Sur,Hogar y Decoración,169199.35,8.28,1.58

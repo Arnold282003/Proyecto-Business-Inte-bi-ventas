@@ -1,0 +1,16 @@
+categoria,posicion,producto_id,producto,ventas_netas,pct_categoria,margen_pct
+Electrohogar,1,P0052,Electrodoméstico de cocina Orbita CO-121,234190.59,12.82,25.04
+Electrohogar,2,P0066,Aspiradora Praxis LI-135,187399.87,10.26,29.88
+Electrohogar,3,P0074,Ventilador/Calefactor Vértice CL-135,178020.49,9.74,23.31
+Hogar y Decoración,1,P0121,Textil Vértice TE-156,105220.95,12.12,49.48
+Hogar y Decoración,2,P0122,Textil Kaisen TE-163,93280.94,10.74,48.86
+Hogar y Decoración,3,P0111,Lámpara Aurora IL-156,91845.6,10.58,47.03
+Muebles,1,P0094,Escritorio Vértice ES-149,185418.14,11.76,31.09
+Muebles,2,P0091,Escritorio Kaisen ES-128,169275.74,10.73,32.91
+Muebles,3,P0082,Silla Praxis SI-135,148496.5,9.42,36.88
+Oficina y Papelería,1,P0152,Organizador Kaisen OR-135,114390.87,10.07,41.87
+Oficina y Papelería,2,P0160,Impresora Norvik IM-121,108558.93,9.56,18.44
+Oficina y Papelería,3,P0159,Impresora Praxis IM-114,97517.14,8.59,17.66
+Tecnología,1,P0004,Laptop Kaisen LA-121,576351.9,10.87,9.86
+Tecnología,2,P0012,Laptop Lumo LA-177,331401.64,6.25,13.25
+Tecnología,3,P0001,Laptop Norvik LA-100,329210.89,6.21,12.52

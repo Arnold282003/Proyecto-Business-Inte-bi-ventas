@@ -1,0 +1,823 @@
+{
+  "config": "{\"version\":\"5.66\",\"themeCollection\":{\"customTheme\":{\"name\":\"NovaMarket9445174302467247.json\",\"type\":1,\"version\":{\"visual\":\"2.4.0\",\"report\":\"3.0.0\",\"page\":\"2.3.0\"}}},\"activeSectionIndex\":0,\"linguisticSchemaSyncVersion\":2,\"objects\":{\"outspacePane\":[{\"properties\":{\"expanded\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "NovaMarket9445174302467247.json",
+            "path": "NovaMarket9445174302467247.json",
+            "type": 201
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "config": "{\"relationships\":[{\"source\":\"ad2da60d46ed09478add\",\"target\":\"f6dbcdcf7a5e5c2728f4\",\"type\":3}]}",
+      "displayName": "1. Resumen ejecutivo",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection1",
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"39b0355645d9fb7786a8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":4000,\"width\":240,\"height\":78,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas netas'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 78.00,
+          "width": 240.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"549177d0e960eab8f68d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":772,\"y\":68,\"z\":10000,\"width\":240,\"height\":78,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Pedidos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Pedidos\"},\"Name\":\"_Medidas.Pedidos\",\"NativeReferenceName\":\"Pedidos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pedidos'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 78.00,
+          "width": 240.00,
+          "x": 772.00,
+          "y": 68.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"594554021d7811033108\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1076,\"y\":2,\"z\":3000,\"width\":188,\"height\":64,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Tiendas.Región\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Región\"},\"Name\":\"Tiendas.Región\",\"NativeReferenceName\":\"Región\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Región'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 188.00,
+          "x": 1076.00,
+          "y": 2.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"5a9eec07a920d51e29d9\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":68,\"z\":6000,\"width\":240,\"height\":78,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Margen Bruto\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Margen Bruto\"},\"Name\":\"_Medidas.Margen Bruto\",\"NativeReferenceName\":\"Margen Bruto\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margen bruto'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 78.00,
+          "width": 240.00,
+          "x": 268.00,
+          "y": 68.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"6dd469a8cc9074a6a77c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":8,\"z\":0,\"width\":520,\"height\":52,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Título Periodo\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Título Periodo\"},\"Name\":\"_Medidas.Título Periodo\",\"NativeReferenceName\":\"Título Periodo\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 52.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 8.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"6e74acb4c3a585a65ca0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1024,\"y\":68,\"z\":12000,\"width\":240,\"height\":78,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ticket Promedio\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ticket Promedio\"},\"Name\":\"_Medidas.Ticket Promedio\",\"NativeReferenceName\":\"Ticket Promedio\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ticket promedio'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 78.00,
+          "width": 240.00,
+          "x": 1024.00,
+          "y": 68.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"8308d97a24ebea565dbf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":146,\"z\":9000,\"width\":240,\"height\":34,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Variación Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Variación Margen\"},\"Name\":\"_Medidas.Texto Variación Margen\",\"NativeReferenceName\":\"Texto Variación Margen\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 240.00,
+          "x": 520.00,
+          "y": 146.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"ad2da60d46ed09478add\",\"layouts\":[{\"id\":0,\"position\":{\"x\":880,\"y\":2,\"z\":2000,\"width\":188,\"height\":64,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"}]},\"syncGroup\":{\"groupName\":\"Anio\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Calendario\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Año\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Año'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 188.00,
+          "x": 880.00,
+          "y": 2.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"b9a1322dd623d2ccd5e3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":464,\"z\":16000,\"width\":820,\"height\":248,\"tabOrder\":16000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}],\"Values\":[{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.% Crecimiento Ventas AA\"},{\"queryRef\":\"_Medidas.Margen Bruto\"},{\"queryRef\":\"_Medidas.% Margen\"},{\"queryRef\":\"_Medidas.% Part. Categoría\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Crecimiento Ventas AA\"},\"Name\":\"_Medidas.% Crecimiento Ventas AA\",\"NativeReferenceName\":\"% Crecimiento Ventas AA\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Margen Bruto\"},\"Name\":\"_Medidas.Margen Bruto\",\"NativeReferenceName\":\"Margen Bruto\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Part. Categoría\"},\"Name\":\"_Medidas.% Part. Categoría\",\"NativeReferenceName\":\"% Part. Categoría\"}]},\"columnProperties\":{\"_Medidas.% Crecimiento Ventas AA\":{\"displayName\":\"Crec. ventas\"},\"_Medidas.% Part. Categoría\":{\"displayName\":\"% de ventas\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"3L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Resultados por categoría'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 248.00,
+          "width": 820.00,
+          "x": 16.00,
+          "y": 464.00,
+          "z": 16000.00
+        },
+        {
+          "config": "{\"name\":\"c3c2e625536c67e255f3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":848,\"y\":188,\"z\":15000,\"width\":416,\"height\":264,\"tabOrder\":15000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Tiendas.Región\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Región\"},\"Name\":\"Tiendas.Región\",\"NativeReferenceName\":\"Región\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas por región'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 264.00,
+          "width": 416.00,
+          "x": 848.00,
+          "y": 188.00,
+          "z": 15000.00
+        },
+        {
+          "config": "{\"name\":\"d1f9af8a114fd88955c5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":188,\"z\":14000,\"width\":820,\"height\":264,\"tabOrder\":14000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Mes Corto\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.Ventas AA\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Corto\"},\"Name\":\"Calendario.Mes Corto\",\"NativeReferenceName\":\"Mes Corto\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas AA\"},\"Name\":\"_Medidas.Ventas AA\",\"NativeReferenceName\":\"Ventas AA\"}]},\"columnProperties\":{\"_Medidas.Ventas AA\":{\"displayName\":\"Año anterior\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#2A78D6'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Ventas Netas\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#898781'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Ventas AA\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas netas por mes vs año anterior'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 264.00,
+          "width": 820.00,
+          "x": 16.00,
+          "y": 188.00,
+          "z": 14000.00
+        },
+        {
+          "config": "{\"name\":\"d5548a92d59f47610fb0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":68,\"z\":8000,\"width\":240,\"height\":78,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% Margen'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 78.00,
+          "width": 240.00,
+          "x": 520.00,
+          "y": 68.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"de2bb49919b6964bfbb0\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":146,\"z\":7000,\"width\":240,\"height\":34,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Crecimiento Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Crecimiento Margen\"},\"Name\":\"_Medidas.Texto Crecimiento Margen\",\"NativeReferenceName\":\"Texto Crecimiento Margen\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 240.00,
+          "x": 268.00,
+          "y": 146.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"de371ec67885d36a8b66\",\"layouts\":[{\"id\":0,\"position\":{\"x\":772,\"y\":146,\"z\":11000,\"width\":240,\"height\":34,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Crecimiento Pedidos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Crecimiento Pedidos\"},\"Name\":\"_Medidas.Texto Crecimiento Pedidos\",\"NativeReferenceName\":\"Texto Crecimiento Pedidos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 240.00,
+          "x": 772.00,
+          "y": 146.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"f3d5b155f4f82c9614ca\",\"layouts\":[{\"id\":0,\"position\":{\"x\":548,\"y\":8,\"z\":1000,\"width\":316,\"height\":52,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Última Fecha\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Última Fecha\"},\"Name\":\"_Medidas.Texto Última Fecha\",\"NativeReferenceName\":\"Texto Última Fecha\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 52.00,
+          "width": 316.00,
+          "x": 548.00,
+          "y": 8.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"f44659a4c72c61d8d012\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1024,\"y\":146,\"z\":13000,\"width\":240,\"height\":34,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Crecimiento Ticket\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Crecimiento Ticket\"},\"Name\":\"_Medidas.Texto Crecimiento Ticket\",\"NativeReferenceName\":\"Texto Crecimiento Ticket\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 240.00,
+          "x": 1024.00,
+          "y": 146.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"f498f215523e3e245772\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":146,\"z\":5000,\"width\":240,\"height\":34,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Texto Crecimiento Ventas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Texto Crecimiento Ventas\"},\"Name\":\"_Medidas.Texto Crecimiento Ventas\",\"NativeReferenceName\":\"Texto Crecimiento Ventas\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"10.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 34.00,
+          "width": 240.00,
+          "x": 16.00,
+          "y": 146.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"f6dbcdcf7a5e5c2728f4\",\"layouts\":[{\"id\":0,\"position\":{\"x\":848,\"y\":464,\"z\":17000,\"width\":416,\"height\":248,\"tabOrder\":17000}}],\"singleVisual\":{\"visualType\":\"hundredPercentStackedBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}],\"Series\":[{\"queryRef\":\"Tiendas.Canal\"}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Tiendas\",\"Type\":0},{\"Name\":\"t2\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Canal\"},\"Name\":\"Tiendas.Canal\",\"NativeReferenceName\":\"Canal\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t2\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#2A78D6'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Tiendas\"}},\"Property\":\"Canal\"}},\"Right\":{\"Literal\":{\"Value\":\"'Tienda física'\"}}}}}]}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#EB6834'\"}}}}}},\"selector\":{\"data\":[{\"scopeId\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Tiendas\"}},\"Property\":\"Canal\"}},\"Right\":{\"Literal\":{\"Value\":\"'Online'\"}}}}}]}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Peso de cada canal por año'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 248.00,
+          "width": 416.00,
+          "x": 848.00,
+          "y": 464.00,
+          "z": 17000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"relationships\":[{\"source\":\"5cc2db375578c82dd67c\",\"target\":\"7a653a62447b0c9dfccc\",\"type\":3},{\"source\":\"5cc2db375578c82dd67c\",\"target\":\"7b95331df92a4b3c6743\",\"type\":3}]}",
+      "displayName": "2. Ventas y tendencias",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection2",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"231f8ad52b8ae8f2edf5\",\"layouts\":[{\"id\":0,\"position\":{\"x\":332,\"y\":68,\"z\":6000,\"width\":300,\"height\":92,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Crecimiento YTD\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Crecimiento YTD\"},\"Name\":\"_Medidas.% Crecimiento YTD\",\"NativeReferenceName\":\"% Crecimiento YTD\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Crecimiento acumulado'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 332.00,
+          "y": 68.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"4b8e85ad1f95f952ff17\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":5000,\"width\":300,\"height\":92,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ventas YTD\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas YTD\"},\"Name\":\"_Medidas.Ventas YTD\",\"NativeReferenceName\":\"Ventas YTD\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas acumuladas del año'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"5c12d481dad7813d04cd\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1112,\"y\":2,\"z\":4000,\"width\":152,\"height\":64,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Categoría'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 152.00,
+          "x": 1112.00,
+          "y": 2.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"5cc2db375578c82dd67c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":2,\"z\":1000,\"width\":148,\"height\":64,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"}]},\"syncGroup\":{\"groupName\":\"Anio\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Calendario\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Año\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Año'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 148.00,
+          "x": 640.00,
+          "y": 2.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"5f360735886854be2150\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":10,\"z\":0,\"width\":520,\"height\":48,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Ventas y tendencias\",\"textStyle\":{\"fontSize\":\"18pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"7a653a62447b0c9dfccc\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":172,\"z\":9000,\"width\":832,\"height\":232,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Año Mes\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.Ventas Media Móvil 3M\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"},\"Name\":\"Calendario.Año Mes\",\"NativeReferenceName\":\"Año Mes\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Media Móvil 3M\"},\"Name\":\"_Medidas.Ventas Media Móvil 3M\",\"NativeReferenceName\":\"Ventas Media Móvil 3M\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"}}}]},\"columnProperties\":{\"_Medidas.Ventas Media Móvil 3M\":{\"displayName\":\"Media móvil 3 meses\"}},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Tendencia mensual y media móvil de 3 meses'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 232.00,
+          "width": 832.00,
+          "x": 16.00,
+          "y": 172.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"7b95331df92a4b3c6743\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":416,\"z\":11000,\"width\":520,\"height\":288,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Calendario.Mes Corto\",\"active\":true}],\"Columns\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}],\"Values\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Corto\"},\"Name\":\"Calendario.Mes Corto\",\"NativeReferenceName\":\"Mes Corto\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"columnProperties\":{\"Calendario.Mes Corto\":{\"displayName\":\"Mes\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"subTotals\":[{\"properties\":{\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"columnSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas por mes y año'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 288.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 416.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"9c971d0a9298bf72af0c\",\"layouts\":[{\"id\":0,\"position\":{\"x\":954,\"y\":2,\"z\":3000,\"width\":150,\"height\":64,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Tiendas.Canal\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Canal\"},\"Name\":\"Tiendas.Canal\",\"NativeReferenceName\":\"Canal\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Canal'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 954.00,
+          "y": 2.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"9deb1b91287e64d12af2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":964,\"y\":68,\"z\":8000,\"width\":300,\"height\":92,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Cumplimiento Meta\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Cumplimiento Meta\"},\"Name\":\"_Medidas.% Cumplimiento Meta\",\"NativeReferenceName\":\"% Cumplimiento Meta\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cumplimiento de meta (+10 %)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 964.00,
+          "y": 68.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"b19f223e9c8059ac5629\",\"layouts\":[{\"id\":0,\"position\":{\"x\":796,\"y\":2,\"z\":2000,\"width\":150,\"height\":64,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Tiendas.Región\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Región\"},\"Name\":\"Tiendas.Región\",\"NativeReferenceName\":\"Región\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Región'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 796.00,
+          "y": 2.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"d39298f2ea1ef340308d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":172,\"z\":10000,\"width\":404,\"height\":232,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Mes Corto\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas YTD\"},{\"queryRef\":\"_Medidas.Ventas YTD AA\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Corto\"},\"Name\":\"Calendario.Mes Corto\",\"NativeReferenceName\":\"Mes Corto\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas YTD\"},\"Name\":\"_Medidas.Ventas YTD\",\"NativeReferenceName\":\"Ventas YTD\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas YTD AA\"},\"Name\":\"_Medidas.Ventas YTD AA\",\"NativeReferenceName\":\"Ventas YTD AA\"}]},\"columnProperties\":{\"_Medidas.Ventas YTD\":{\"displayName\":\"Año actual\"},\"_Medidas.Ventas YTD AA\":{\"displayName\":\"Año anterior\"}},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Acumulado del año vs anterior'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 232.00,
+          "width": 404.00,
+          "x": 860.00,
+          "y": 172.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"d6431b1c96124ce50d5b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":416,\"z\":13000,\"width\":404,\"height\":288,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Pronostico.Mes Pronóstico\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Real (serie pronóstico)\"},{\"queryRef\":\"_Medidas.Ventas Pronosticadas\"},{\"queryRef\":\"_Medidas.Pronóstico Límite Inferior\"},{\"queryRef\":\"_Medidas.Pronóstico Límite Superior\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Pronostico\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Pronóstico\"},\"Name\":\"Pronostico.Mes Pronóstico\",\"NativeReferenceName\":\"Mes Pronóstico\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Real (serie pronóstico)\"},\"Name\":\"_Medidas.Real (serie pronóstico)\",\"NativeReferenceName\":\"Real (serie pronóstico)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Pronosticadas\"},\"Name\":\"_Medidas.Ventas Pronosticadas\",\"NativeReferenceName\":\"Ventas Pronosticadas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Pronóstico Límite Inferior\"},\"Name\":\"_Medidas.Pronóstico Límite Inferior\",\"NativeReferenceName\":\"Pronóstico Límite Inferior\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Pronóstico Límite Superior\"},\"Name\":\"_Medidas.Pronóstico Límite Superior\",\"NativeReferenceName\":\"Pronóstico Límite Superior\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Pronóstico\"}}}]},\"columnProperties\":{\"_Medidas.Real (serie pronóstico)\":{\"displayName\":\"Real\"},\"_Medidas.Ventas Pronosticadas\":{\"displayName\":\"Pronóstico\"},\"_Medidas.Pronóstico Límite Inferior\":{\"displayName\":\"Mínimo\"},\"_Medidas.Pronóstico Límite Superior\":{\"displayName\":\"Máximo\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"dataPoint\":[{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#2A78D6'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Real (serie pronóstico)\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#EB6834'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Ventas Pronosticadas\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C3C2B7'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Pronóstico Límite Inferior\"}},{\"properties\":{\"fill\":{\"solid\":{\"color\":{\"expr\":{\"Literal\":{\"Value\":\"'#C3C2B7'\"}}}}}},\"selector\":{\"metadata\":\"_Medidas.Pronóstico Límite Superior\"}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Pronóstico mensual (escenario alto)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 288.00,
+          "width": 404.00,
+          "x": 860.00,
+          "y": 416.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"e38f6fdcd2627dde166d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":648,\"y\":68,\"z\":7000,\"width\":300,\"height\":92,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ventas Últimos 12 Meses\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Últimos 12 Meses\"},\"Name\":\"_Medidas.Ventas Últimos 12 Meses\",\"NativeReferenceName\":\"Ventas Últimos 12 Meses\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Últimos 12 meses'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 648.00,
+          "y": 68.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"ef887f702d9ce6779db1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":548,\"y\":416,\"z\":12000,\"width\":300,\"height\":288,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Día Semana\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Día Semana\"},\"Name\":\"Calendario.Día Semana\",\"NativeReferenceName\":\"Día Semana\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas por día de la semana'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 288.00,
+          "width": 300.00,
+          "x": 548.00,
+          "y": 416.00,
+          "z": 12000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"relationships\":[{\"source\":\"11cf89e1d7f0eff043a3\",\"target\":\"ee871ec1b87d7c181041\",\"type\":3}]}",
+      "displayName": "3. Rentabilidad y descuentos",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection3",
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"11cf89e1d7f0eff043a3\",\"layouts\":[{\"id\":0,\"position\":{\"x\":796,\"y\":2,\"z\":1000,\"width\":150,\"height\":64,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"}]},\"syncGroup\":{\"groupName\":\"Anio\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Calendario\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Año\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Año'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 796.00,
+          "y": 2.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"24eee2ee9737a32e63b6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":436,\"z\":11000,\"width\":520,\"height\":268,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"scatterChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Productos.Subcategoría\",\"active\":true}],\"X\":[{\"queryRef\":\"_Medidas.Ventas Netas\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.% Margen\"}],\"Size\":[{\"queryRef\":\"_Medidas.Unidades\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Subcategoría\"},\"Name\":\"Productos.Subcategoría\",\"NativeReferenceName\":\"Subcategoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Unidades\"},\"Name\":\"_Medidas.Unidades\",\"NativeReferenceName\":\"Unidades\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas vs margen por subcategoría'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 436.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"40c9e7b360a4f4b0f851\",\"layouts\":[{\"id\":0,\"position\":{\"x\":964,\"y\":68,\"z\":7000,\"width\":300,\"height\":92,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Líneas con Pérdida\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Líneas con Pérdida\"},\"Name\":\"_Medidas.% Líneas con Pérdida\",\"NativeReferenceName\":\"% Líneas con Pérdida\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Líneas vendidas con pérdida'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 964.00,
+          "y": 68.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"53e92fb5a3116c15caaf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":172,\"z\":8000,\"width\":412,\"height\":252,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Ventas.Descuento %\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Ventas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Descuento %\"},\"Name\":\"Ventas.Descuento %\",\"NativeReferenceName\":\"Descuento %\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Descuento %\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margen % por nivel de descuento'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 252.00,
+          "width": 412.00,
+          "x": 16.00,
+          "y": 172.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"6312eb446a014c0d1ae2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1112,\"y\":2,\"z\":3000,\"width\":152,\"height\":64,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Tiendas.Canal\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Canal\"},\"Name\":\"Tiendas.Canal\",\"NativeReferenceName\":\"Canal\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Canal'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 152.00,
+          "x": 1112.00,
+          "y": 2.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"711bd082444fe904e374\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":4000,\"width\":300,\"height\":92,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% Margen'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"a2d5e5abb22b11f8e8b7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":172,\"z\":10000,\"width\":404,\"height\":252,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Efecto Tasa Margen (pp)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Efecto Tasa Margen (pp)\"},\"Name\":\"_Medidas.Efecto Tasa Margen (pp)\",\"NativeReferenceName\":\"Efecto Tasa Margen (pp)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Efecto tasa por categoría (pp)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 252.00,
+          "width": 404.00,
+          "x": 860.00,
+          "y": 172.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"a34f8afea09b02110929\",\"layouts\":[{\"id\":0,\"position\":{\"x\":332,\"y\":68,\"z\":5000,\"width\":300,\"height\":92,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Variación % Margen (pp)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Variación % Margen (pp)\"},\"Name\":\"_Medidas.Variación % Margen (pp)\",\"NativeReferenceName\":\"Variación % Margen (pp)\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Cambio de margen'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 332.00,
+          "y": 68.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"ade4747ca40aa5bf2c6b\",\"layouts\":[{\"id\":0,\"position\":{\"x\":648,\"y\":68,\"z\":6000,\"width\":300,\"height\":92,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Descuento\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Descuento\"},\"Name\":\"_Medidas.% Descuento\",\"NativeReferenceName\":\"% Descuento\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% Descuento'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 648.00,
+          "y": 68.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"b373f2f5c6f68b629494\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":10,\"z\":0,\"width\":520,\"height\":48,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Rentabilidad y descuentos\",\"textStyle\":{\"fontSize\":\"18pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"e81d99d6a806ddf0a583\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":172,\"z\":9000,\"width\":408,\"height\":252,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"clusteredColumnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Ventas.Descuento %\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.% Líneas con Pérdida\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Ventas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Descuento %\"},\"Name\":\"Ventas.Descuento %\",\"NativeReferenceName\":\"Descuento %\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Líneas con Pérdida\"},\"Name\":\"_Medidas.% Líneas con Pérdida\",\"NativeReferenceName\":\"% Líneas con Pérdida\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Descuento %\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryAxis\":[{\"properties\":{\"axisType\":{\"expr\":{\"Literal\":{\"Value\":\"'Categorical'\"}}}}}],\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% de líneas con pérdida por descuento'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 252.00,
+          "width": 408.00,
+          "x": 440.00,
+          "y": 172.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"e8c7553039a411c4b5bf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":954,\"y\":2,\"z\":2000,\"width\":150,\"height\":64,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Categoría'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 954.00,
+          "y": 2.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"ee871ec1b87d7c181041\",\"layouts\":[{\"id\":0,\"position\":{\"x\":548,\"y\":436,\"z\":12000,\"width\":432,\"height\":268,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Mes Corto\",\"active\":true}],\"Series\":[{\"queryRef\":\"Calendario.Año\"}],\"Y\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Mes Corto\"},\"Name\":\"Calendario.Mes Corto\",\"NativeReferenceName\":\"Mes Corto\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margen % mensual por año'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.00,
+          "width": 432.00,
+          "x": 548.00,
+          "y": 436.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"f767224438b18cf364ee\",\"layouts\":[{\"id\":0,\"position\":{\"x\":992,\"y\":436,\"z\":13000,\"width\":272,\"height\":268,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Categoría\"},{\"queryRef\":\"_Medidas.Efecto Tasa Margen (pp)\"},{\"queryRef\":\"_Medidas.Efecto Mezcla Margen (pp)\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Efecto Tasa Margen (pp)\"},\"Name\":\"_Medidas.Efecto Tasa Margen (pp)\",\"NativeReferenceName\":\"Efecto Tasa Margen (pp)\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Efecto Mezcla Margen (pp)\"},\"Name\":\"_Medidas.Efecto Mezcla Margen (pp)\",\"NativeReferenceName\":\"Efecto Mezcla Margen (pp)\"}]},\"columnProperties\":{\"_Medidas.Efecto Tasa Margen (pp)\":{\"displayName\":\"Tasa\"},\"_Medidas.Efecto Mezcla Margen (pp)\":{\"displayName\":\"Mezcla\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Puente de margen (pp)'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.00,
+          "width": 272.00,
+          "x": 992.00,
+          "y": 436.00,
+          "z": 13000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "4. Productos Top N",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection4",
+      "ordinal": 3,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"1c84efaa3ad2f379d66a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":5000,\"width\":412,\"height\":92,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ventas Top N Productos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Top N Productos\"},\"Name\":\"_Medidas.Ventas Top N Productos\",\"NativeReferenceName\":\"Ventas Top N Productos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas del Top N'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 412.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"538a16c65246aad3e24d\",\"layouts\":[{\"id\":0,\"position\":{\"x\":796,\"y\":2,\"z\":2000,\"width\":150,\"height\":64,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Categoría'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 796.00,
+          "y": 2.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"5ab036756b7d947bbea1\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":2,\"z\":1000,\"width\":148,\"height\":64,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"}]},\"syncGroup\":{\"groupName\":\"Anio\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Calendario\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Año\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Año'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 148.00,
+          "x": 640.00,
+          "y": 2.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"5bb9747a4caf5e8cac8a\",\"layouts\":[{\"id\":0,\"position\":{\"x\":440,\"y\":68,\"z\":6000,\"width\":408,\"height\":92,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Concentración Top N Productos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Concentración Top N Productos\"},\"Name\":\"_Medidas.% Concentración Top N Productos\",\"NativeReferenceName\":\"% Concentración Top N Productos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Concentración del Top N'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 408.00,
+          "x": 440.00,
+          "y": 68.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"80ad45f19089a0563681\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":10,\"z\":0,\"width\":520,\"height\":48,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Productos Top N\",\"textStyle\":{\"fontSize\":\"18pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"82b19c34ceab817291c8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":452,\"z\":10000,\"width\":856,\"height\":260,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ranking Producto\"},{\"queryRef\":\"Productos.Producto\"},{\"queryRef\":\"Productos.Categoría\"},{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.% Crecimiento Ventas AA\"},{\"queryRef\":\"_Medidas.% Margen\"},{\"queryRef\":\"_Medidas.% Part. dentro de Categoría\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ranking Producto\"},\"Name\":\"_Medidas.Ranking Producto\",\"NativeReferenceName\":\"Ranking Producto\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Producto\"},\"Name\":\"Productos.Producto\",\"NativeReferenceName\":\"Producto\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Crecimiento Ventas AA\"},\"Name\":\"_Medidas.% Crecimiento Ventas AA\",\"NativeReferenceName\":\"% Crecimiento Ventas AA\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Part. dentro de Categoría\"},\"Name\":\"_Medidas.% Part. dentro de Categoría\",\"NativeReferenceName\":\"% Part. dentro de Categoría\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ranking Producto\"}}}]},\"columnProperties\":{\"_Medidas.Ranking Producto\":{\"displayName\":\"#\"},\"_Medidas.% Crecimiento Ventas AA\":{\"displayName\":\"Crec. ventas\"},\"_Medidas.% Part. dentro de Categoría\":{\"displayName\":\"% de su categoría\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ranking detallado'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"Filter0278395e4f3221c77c9b\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Medidas\"}},\"Property\":\"Es Top N Producto\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Es Top N Producto\"}},\"Right\":{\"Literal\":{\"Value\":\"1L\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 260.00,
+          "width": 856.00,
+          "x": 16.00,
+          "y": 452.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"8ae4e7b370c397fb19ce\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1112,\"y\":2,\"z\":4000,\"width\":152,\"height\":64,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Top N.Top N\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Top N\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Top N\"},\"Name\":\"Top N.Top N\",\"NativeReferenceName\":\"Top N\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Top N\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Top N\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"10L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top N'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 152.00,
+          "x": 1112.00,
+          "y": 2.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"b1b9123c50dc33fe3dbf\",\"layouts\":[{\"id\":0,\"position\":{\"x\":884,\"y\":452,\"z\":11000,\"width\":380,\"height\":260,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Productos.Marca\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Marca\"},\"Name\":\"Productos.Marca\",\"NativeReferenceName\":\"Marca\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Margen % por marca'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 380.00,
+          "x": 884.00,
+          "y": 452.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"ba20b4307db7443b36d6\",\"layouts\":[{\"id\":0,\"position\":{\"x\":954,\"y\":2,\"z\":3000,\"width\":150,\"height\":64,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Subcategoría\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Subcategoría\"},\"Name\":\"Productos.Subcategoría\",\"NativeReferenceName\":\"Subcategoría\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Subcategoría'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 954.00,
+          "y": 2.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"bdc785e5b6d218a216ca\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":172,\"z\":8000,\"width\":620,\"height\":268,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Productos.Producto\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Producto\"},\"Name\":\"Productos.Producto\",\"NativeReferenceName\":\"Producto\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"}}}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"labels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"valueAxis\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"categoryAxis\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"innerPadding\":{\"expr\":{\"Literal\":{\"Value\":\"20L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top N productos por ventas'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"Filter0278395e4f3221c77c9b\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Medidas\"}},\"Property\":\"Es Top N Producto\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Es Top N Producto\"}},\"Right\":{\"Literal\":{\"Value\":\"1L\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 268.00,
+          "width": 620.00,
+          "x": 16.00,
+          "y": 172.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"d00dad2fc52f41c34daa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":648,\"y\":172,\"z\":9000,\"width\":616,\"height\":268,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"treemap\",\"projections\":{\"Group\":[{\"queryRef\":\"Productos.Categoría\",\"active\":true}],\"Details\":[{\"queryRef\":\"Productos.Subcategoría\"}],\"Values\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Categoría\"},\"Name\":\"Productos.Categoría\",\"NativeReferenceName\":\"Categoría\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Subcategoría\"},\"Name\":\"Productos.Subcategoría\",\"NativeReferenceName\":\"Subcategoría\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas por categoría y subcategoría'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 268.00,
+          "width": 616.00,
+          "x": 648.00,
+          "y": 172.00,
+          "z": 9000.00
+        },
+        {
+          "config": "{\"name\":\"f7365e4fa4073a737dd8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":860,\"y\":68,\"z\":7000,\"width\":404,\"height\":92,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Unidades\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Unidades\"},\"Name\":\"_Medidas.Unidades\",\"NativeReferenceName\":\"Unidades\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Unidades'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 404.00,
+          "x": 860.00,
+          "y": 68.00,
+          "z": 7000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{\"relationships\":[{\"source\":\"65085753c15f1a47f5aa\",\"target\":\"a6fa265b3595090fbd22\",\"type\":3},{\"source\":\"65085753c15f1a47f5aa\",\"target\":\"03a8f2eb87ebeb491375\",\"type\":3}]}",
+      "displayName": "5. Clientes",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection5",
+      "ordinal": 4,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"00350a927a0eb8bfed86\",\"layouts\":[{\"id\":0,\"position\":{\"x\":796,\"y\":2,\"z\":2000,\"width\":150,\"height\":64,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Clientes.Segmento\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Clientes\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Segmento\"},\"Name\":\"Clientes.Segmento\",\"NativeReferenceName\":\"Segmento\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Segmento'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 796.00,
+          "y": 2.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"03a8f2eb87ebeb491375\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":436,\"z\":12000,\"width\":688,\"height\":268,\"tabOrder\":12000}}],\"singleVisual\":{\"visualType\":\"pivotTable\",\"projections\":{\"Rows\":[{\"queryRef\":\"Clientes.Cohorte\",\"active\":true}],\"Columns\":[{\"queryRef\":\"Ventas.Meses desde Primera Compra\",\"active\":true}],\"Values\":[{\"queryRef\":\"_Medidas.% Retención Cohorte\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Clientes\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Ventas\",\"Type\":0},{\"Name\":\"t2\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Cohorte\"},\"Name\":\"Clientes.Cohorte\",\"NativeReferenceName\":\"Cohorte\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Meses desde Primera Compra\"},\"Name\":\"Ventas.Meses desde Primera Compra\",\"NativeReferenceName\":\"Meses desde Primera Compra\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t2\"}},\"Property\":\"% Retención Cohorte\"},\"Name\":\"_Medidas.% Retención Cohorte\",\"NativeReferenceName\":\"% Retención Cohorte\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}],\"subTotals\":[{\"properties\":{\"rowSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}},\"columnSubtotals\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Retención por cohorte 2024 (% que vuelve a comprar)'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"Filter96d61ac051362fa57512\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Clientes\"}},\"Property\":\"Cohorte\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Clientes\",\"Type\":0}],\"Where\":[{\"Condition\":{\"StartsWith\":{\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Cohorte\"}},\"Right\":{\"Literal\":{\"Value\":\"'2024'\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1},{\"name\":\"Filter3627a93dc68e47aaa276\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Ventas\"}},\"Property\":\"Meses desde Primera Compra\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Ventas\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":2,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Meses desde Primera Compra\"}},\"Right\":{\"Literal\":{\"Value\":\"1L\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1},{\"name\":\"Filter755eff0912b52777daa4\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Ventas\"}},\"Property\":\"Meses desde Primera Compra\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Ventas\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":4,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Meses desde Primera Compra\"}},\"Right\":{\"Literal\":{\"Value\":\"12L\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 268.00,
+          "width": 688.00,
+          "x": 16.00,
+          "y": 436.00,
+          "z": 12000.00
+        },
+        {
+          "config": "{\"name\":\"1464801f0d943aa92dbe\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":5000,\"width\":238,\"height\":92,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Clientes Activos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Clientes Activos\"},\"Name\":\"_Medidas.Clientes Activos\",\"NativeReferenceName\":\"Clientes Activos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clientes activos'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 238.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"49aafd481e5d16ba0e0f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":268,\"y\":68,\"z\":6000,\"width\":238,\"height\":92,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Clientes Nuevos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Clientes Nuevos\"},\"Name\":\"_Medidas.Clientes Nuevos\",\"NativeReferenceName\":\"Clientes Nuevos\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Clientes nuevos'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 238.00,
+          "x": 268.00,
+          "y": 68.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"5fe2a5d85a722f082e35\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":10,\"z\":0,\"width\":520,\"height\":48,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Clientes\",\"textStyle\":{\"fontSize\":\"18pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 10.00,
+          "z": 0.00
+        },
+        {
+          "config": "{\"name\":\"60ad8b314a34dc491425\",\"layouts\":[{\"id\":0,\"position\":{\"x\":954,\"y\":2,\"z\":3000,\"width\":150,\"height\":64,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Clientes.Segmento RFM\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Clientes\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Segmento RFM\"},\"Name\":\"Clientes.Segmento RFM\",\"NativeReferenceName\":\"Segmento RFM\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Segmento RFM'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 150.00,
+          "x": 954.00,
+          "y": 2.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"65085753c15f1a47f5aa\",\"layouts\":[{\"id\":0,\"position\":{\"x\":640,\"y\":2,\"z\":1000,\"width\":148,\"height\":64,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Calendario.Año\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año\"},\"Name\":\"Calendario.Año\",\"NativeReferenceName\":\"Año\"}]},\"syncGroup\":{\"groupName\":\"Anio\",\"fieldChanges\":true,\"filterChanges\":true},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Calendario\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Año\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"2025L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Año'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 148.00,
+          "x": 640.00,
+          "y": 2.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"6dadc3e417f5cb2bd115\",\"layouts\":[{\"id\":0,\"position\":{\"x\":772,\"y\":68,\"z\":8000,\"width\":238,\"height\":92,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Venta por Cliente\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Venta por Cliente\"},\"Name\":\"_Medidas.Venta por Cliente\",\"NativeReferenceName\":\"Venta por Cliente\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Venta por cliente'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 238.00,
+          "x": 772.00,
+          "y": 68.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"a6fa265b3595090fbd22\",\"layouts\":[{\"id\":0,\"position\":{\"x\":668,\"y\":172,\"z\":11000,\"width\":596,\"height\":252,\"tabOrder\":11000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Clientes.Segmento RFM\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.% Part. Clientes\"},{\"queryRef\":\"_Medidas.% Part. del Total\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Clientes\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Segmento RFM\"},\"Name\":\"Clientes.Segmento RFM\",\"NativeReferenceName\":\"Segmento RFM\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Part. Clientes\"},\"Name\":\"_Medidas.% Part. Clientes\",\"NativeReferenceName\":\"% Part. Clientes\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Part. del Total\"},\"Name\":\"_Medidas.% Part. del Total\",\"NativeReferenceName\":\"% Part. del Total\"}]},\"columnProperties\":{\"_Medidas.% Part. Clientes\":{\"displayName\":\"% de clientes\"},\"_Medidas.% Part. del Total\":{\"displayName\":\"% de ventas\"}},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Segmentos RFM: % de clientes vs % de ventas'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"Filter8be7305a8a81eee80f77\",\"expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"Clientes\"}},\"Property\":\"Segmento RFM\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"Clientes\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Not\":{\"Expression\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Segmento RFM\"}},\"Right\":{\"Literal\":{\"Value\":\"'Sin compras'\"}}}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 252.00,
+          "width": 596.00,
+          "x": 668.00,
+          "y": 172.00,
+          "z": 11000.00
+        },
+        {
+          "config": "{\"name\":\"b47c827a5c985def600e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":520,\"y\":68,\"z\":7000,\"width\":238,\"height\":92,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Clientes Recurrentes\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Clientes Recurrentes\"},\"Name\":\"_Medidas.% Clientes Recurrentes\",\"NativeReferenceName\":\"% Clientes Recurrentes\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% recurrentes'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 238.00,
+          "x": 520.00,
+          "y": 68.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"d029311d35ff21a6b9b2\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1112,\"y\":2,\"z\":4000,\"width\":152,\"height\":64,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Top N.Top N\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Top N\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Top N\"},\"Name\":\"Top N.Top N\",\"NativeReferenceName\":\"Top N\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Top N\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Top N\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"10L\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Top N'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 152.00,
+          "x": 1112.00,
+          "y": 2.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"d93ec321b9bdda1f7562\",\"layouts\":[{\"id\":0,\"position\":{\"x\":716,\"y\":436,\"z\":13000,\"width\":548,\"height\":268,\"tabOrder\":13000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ranking Cliente\"},{\"queryRef\":\"Clientes.ClienteID\"},{\"queryRef\":\"Clientes.Cliente\"},{\"queryRef\":\"Clientes.Segmento\"},{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.Pedidos\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"Clientes\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ranking Cliente\"},\"Name\":\"_Medidas.Ranking Cliente\",\"NativeReferenceName\":\"Ranking Cliente\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"ClienteID\"},\"Name\":\"Clientes.ClienteID\",\"NativeReferenceName\":\"ClienteID\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Cliente\"},\"Name\":\"Clientes.Cliente\",\"NativeReferenceName\":\"Cliente\"},{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Segmento\"},\"Name\":\"Clientes.Segmento\",\"NativeReferenceName\":\"Segmento\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Pedidos\"},\"Name\":\"_Medidas.Pedidos\",\"NativeReferenceName\":\"Pedidos\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ranking Cliente\"}}}]},\"columnProperties\":{\"_Medidas.Ranking Cliente\":{\"displayName\":\"#\"},\"Clientes.ClienteID\":{\"displayName\":\"ID\"},\"_Medidas.Ventas Netas\":{\"displayName\":\"Ventas\"}},\"drillFilterOtherVisuals\":true,\"objects\":{\"grid\":[{\"properties\":{\"textSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}},\"rowPadding\":{\"expr\":{\"Literal\":{\"Value\":\"0L\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Mejores clientes'\"}}}}}]}}}",
+          "filters": "[{\"name\":\"Filterf8dfb4195ad15ba0879b\",\"expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Entity\":\"_Medidas\"}},\"Property\":\"Es Top N Cliente\"}},\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"f\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Where\":[{\"Condition\":{\"Comparison\":{\"ComparisonKind\":0,\"Left\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"f\"}},\"Property\":\"Es Top N Cliente\"}},\"Right\":{\"Literal\":{\"Value\":\"1L\"}}}}}]},\"type\":\"Advanced\",\"howCreated\":1}]",
+          "height": 268.00,
+          "width": 548.00,
+          "x": 716.00,
+          "y": 436.00,
+          "z": 13000.00
+        },
+        {
+          "config": "{\"name\":\"f1d6871f3484e2e76756\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":172,\"z\":10000,\"width\":640,\"height\":252,\"tabOrder\":10000}}],\"singleVisual\":{\"visualType\":\"columnChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Año Mes\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Clientes Nuevos\"},{\"queryRef\":\"_Medidas.Ventas Clientes Recurrentes\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"},\"Name\":\"Calendario.Año Mes\",\"NativeReferenceName\":\"Año Mes\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Clientes Nuevos\"},\"Name\":\"_Medidas.Ventas Clientes Nuevos\",\"NativeReferenceName\":\"Ventas Clientes Nuevos\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Clientes Recurrentes\"},\"Name\":\"_Medidas.Ventas Clientes Recurrentes\",\"NativeReferenceName\":\"Ventas Clientes Recurrentes\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"}}}]},\"columnProperties\":{\"_Medidas.Ventas Clientes Nuevos\":{\"displayName\":\"Nuevos\"},\"_Medidas.Ventas Clientes Recurrentes\":{\"displayName\":\"Recurrentes\"}},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas de clientes nuevos y recurrentes'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 252.00,
+          "width": 640.00,
+          "x": 16.00,
+          "y": 172.00,
+          "z": 10000.00
+        },
+        {
+          "config": "{\"name\":\"f4286a7e0f8f4b27fc05\",\"layouts\":[{\"id\":0,\"position\":{\"x\":1024,\"y\":68,\"z\":9000,\"width\":240,\"height\":92,\"tabOrder\":9000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Concentración Top N Clientes\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Concentración Top N Clientes\"},\"Name\":\"_Medidas.% Concentración Top N Clientes\",\"NativeReferenceName\":\"% Concentración Top N Clientes\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Concentración Top N'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 240.00,
+          "x": 1024.00,
+          "y": 68.00,
+          "z": 9000.00
+        }
+      ],
+      "width": 1280.00
+    },
+    {
+      "config": "{}",
+      "displayName": "6. Detalle de producto",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.00,
+      "name": "ReportSection6",
+      "ordinal": 5,
+      "visualContainers": [
+        {
+          "config": "{\"name\":\"065c340a33db100a6fbb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":68,\"z\":2000,\"width\":300,\"height\":92,\"tabOrder\":2000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas netas 2023-2025'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 16.00,
+          "y": 68.00,
+          "z": 2000.00
+        },
+        {
+          "config": "{\"name\":\"216b1c33e9cf912b7c8f\",\"layouts\":[{\"id\":0,\"position\":{\"x\":768,\"y\":444,\"z\":8000,\"width\":496,\"height\":260,\"tabOrder\":8000}}],\"singleVisual\":{\"visualType\":\"clusteredBarChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Clientes.Segmento\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Clientes\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Segmento\"},\"Name\":\"Clientes.Segmento\",\"NativeReferenceName\":\"Segmento\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas por segmento de cliente'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 496.00,
+          "x": 768.00,
+          "y": 444.00,
+          "z": 8000.00
+        },
+        {
+          "config": "{\"name\":\"246d14a2452e31a673fb\",\"layouts\":[{\"id\":0,\"position\":{\"x\":648,\"y\":68,\"z\":4000,\"width\":300,\"height\":92,\"tabOrder\":4000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.Unidades\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Unidades\"},\"Name\":\"_Medidas.Unidades\",\"NativeReferenceName\":\"Unidades\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Unidades'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 648.00,
+          "y": 68.00,
+          "z": 4000.00
+        },
+        {
+          "config": "{\"name\":\"27fef1ceadb461fed96e\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":172,\"z\":6000,\"width\":1248,\"height\":260,\"tabOrder\":6000}}],\"singleVisual\":{\"visualType\":\"lineChart\",\"projections\":{\"Category\":[{\"queryRef\":\"Calendario.Año Mes\",\"active\":true}],\"Y\":[{\"queryRef\":\"_Medidas.Ventas Netas\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Calendario\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"},\"Name\":\"Calendario.Año Mes\",\"NativeReferenceName\":\"Año Mes\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"}],\"OrderBy\":[{\"Direction\":1,\"Expression\":{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Año Mes\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Ventas mensuales del producto'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 1248.00,
+          "x": 16.00,
+          "y": 172.00,
+          "z": 6000.00
+        },
+        {
+          "config": "{\"name\":\"2f2b4012c01883c7a1c7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":964,\"y\":68,\"z\":5000,\"width\":300,\"height\":92,\"tabOrder\":5000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Descuento\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Descuento\"},\"Name\":\"_Medidas.% Descuento\",\"NativeReferenceName\":\"% Descuento\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% Descuento'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 964.00,
+          "y": 68.00,
+          "z": 5000.00
+        },
+        {
+          "config": "{\"name\":\"680041530452148a58be\",\"layouts\":[{\"id\":0,\"position\":{\"x\":332,\"y\":68,\"z\":3000,\"width\":300,\"height\":92,\"tabOrder\":3000}}],\"singleVisual\":{\"visualType\":\"card\",\"projections\":{\"Values\":[{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"categoryLabels\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"labels\":[{\"properties\":{\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"22.0D\"}}},\"labelDisplayUnits\":{\"expr\":{\"Literal\":{\"Value\":\"1.0D\"}}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'% Margen'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 92.00,
+          "width": 300.00,
+          "x": 332.00,
+          "y": 68.00,
+          "z": 3000.00
+        },
+        {
+          "config": "{\"name\":\"da6aba5f4904415ef8b7\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":444,\"z\":7000,\"width\":740,\"height\":260,\"tabOrder\":7000}}],\"singleVisual\":{\"visualType\":\"tableEx\",\"projections\":{\"Values\":[{\"queryRef\":\"Tiendas.Tienda\"},{\"queryRef\":\"_Medidas.Unidades\"},{\"queryRef\":\"_Medidas.Ventas Netas\"},{\"queryRef\":\"_Medidas.% Margen\"}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Tiendas\",\"Type\":0},{\"Name\":\"t1\",\"Entity\":\"_Medidas\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Tienda\"},\"Name\":\"Tiendas.Tienda\",\"NativeReferenceName\":\"Tienda\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Unidades\"},\"Name\":\"_Medidas.Unidades\",\"NativeReferenceName\":\"Unidades\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"},\"Name\":\"_Medidas.Ventas Netas\",\"NativeReferenceName\":\"Ventas Netas\"},{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"% Margen\"},\"Name\":\"_Medidas.% Margen\",\"NativeReferenceName\":\"% Margen\"}],\"OrderBy\":[{\"Direction\":2,\"Expression\":{\"Measure\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t1\"}},\"Property\":\"Ventas Netas\"}}}]},\"drillFilterOtherVisuals\":true,\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Desempeño por tienda'\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 260.00,
+          "width": 740.00,
+          "x": 16.00,
+          "y": 444.00,
+          "z": 7000.00
+        },
+        {
+          "config": "{\"name\":\"e3e245e9b232617445a8\",\"layouts\":[{\"id\":0,\"position\":{\"x\":760,\"y\":2,\"z\":1000,\"width\":504,\"height\":64,\"tabOrder\":1000}}],\"singleVisual\":{\"visualType\":\"slicer\",\"projections\":{\"Values\":[{\"queryRef\":\"Productos.Producto\",\"active\":true}]},\"prototypeQuery\":{\"Version\":2,\"From\":[{\"Name\":\"t0\",\"Entity\":\"Productos\",\"Type\":0}],\"Select\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"t0\"}},\"Property\":\"Producto\"},\"Name\":\"Productos.Producto\",\"NativeReferenceName\":\"Producto\"}]},\"drillFilterOtherVisuals\":true,\"objects\":{\"data\":[{\"properties\":{\"mode\":{\"expr\":{\"Literal\":{\"Value\":\"'Dropdown'\"}}}}}],\"header\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"false\"}}}}}],\"selection\":[{\"properties\":{\"singleSelect\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}}}}],\"general\":[{\"properties\":{\"filter\":{\"filter\":{\"Version\":2,\"From\":[{\"Name\":\"s\",\"Entity\":\"Productos\",\"Type\":0}],\"Where\":[{\"Condition\":{\"In\":{\"Expressions\":[{\"Column\":{\"Expression\":{\"SourceRef\":{\"Source\":\"s\"}},\"Property\":\"Producto\"}}],\"Values\":[[{\"Literal\":{\"Value\":\"'Laptop Kaisen LA-121'\"}}]]}}}]}}}}]},\"vcObjects\":{\"title\":[{\"properties\":{\"show\":{\"expr\":{\"Literal\":{\"Value\":\"true\"}}},\"text\":{\"expr\":{\"Literal\":{\"Value\":\"'Producto'\"}}},\"fontSize\":{\"expr\":{\"Literal\":{\"Value\":\"8.0D\"}}}}}],\"padding\":[{\"properties\":{\"top\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}},\"bottom\":{\"expr\":{\"Literal\":{\"Value\":\"0.0D\"}}}}}]}}}",
+          "filters": "[]",
+          "height": 64.00,
+          "width": 504.00,
+          "x": 760.00,
+          "y": 2.00,
+          "z": 1000.00
+        },
+        {
+          "config": "{\"name\":\"f1946e864e0517ad6b08\",\"layouts\":[{\"id\":0,\"position\":{\"x\":16,\"y\":10,\"z\":0,\"width\":520,\"height\":48,\"tabOrder\":0}}],\"singleVisual\":{\"visualType\":\"textbox\",\"drillFilterOtherVisuals\":true,\"objects\":{\"general\":[{\"properties\":{\"paragraphs\":[{\"textRuns\":[{\"value\":\"Detalle de producto\",\"textStyle\":{\"fontSize\":\"18pt\",\"fontWeight\":\"bold\"}}]}]}}]}}}",
+          "filters": "[]",
+          "height": 48.00,
+          "width": 520.00,
+          "x": 16.00,
+          "y": 10.00,
+          "z": 0.00
+        }
+      ],
+      "width": 1280.00
+    }
+  ],
+  "theme": "NovaMarket9445174302467247.json"
+}

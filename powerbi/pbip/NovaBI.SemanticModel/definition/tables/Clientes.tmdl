@@ -1,0 +1,193 @@
+table Clientes
+	lineageTag: f659409d-67a5-42f0-a361-3586772961fa
+
+	column ClienteID
+		dataType: string
+		lineageTag: 64920296-32f3-4370-a2a0-b381b1ffcca2
+		summarizeBy: none
+		sourceColumn: ClienteID
+
+	column Cliente
+		dataType: string
+		lineageTag: a84269f7-038c-4a3e-a5b2-5011147519fd
+		summarizeBy: none
+		sourceColumn: Cliente
+
+	column Email
+		dataType: string
+		isHidden
+		lineageTag: bbeb0fb8-de3a-4cc6-a63a-5137e2c4a4a9
+		summarizeBy: none
+		sourceColumn: Email
+
+	column Segmento
+		dataType: string
+		lineageTag: 58e6d4d8-f16c-4096-b501-5e79e5c4466f
+		summarizeBy: none
+		sourceColumn: Segmento
+
+	column 'Ciudad Cliente'
+		dataType: string
+		lineageTag: 74604b8d-5c8f-4d60-9a40-82ee94a3770f
+		summarizeBy: none
+		sourceColumn: Ciudad Cliente
+
+	column 'Región Cliente'
+		dataType: string
+		lineageTag: fef31d5f-5c55-49d8-844f-c24fcf386935
+		summarizeBy: none
+		sourceColumn: Región Cliente
+
+	column 'Fecha Alta'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 5106e658-a965-49da-9197-4acef00648e7
+		summarizeBy: none
+		sourceColumn: Fecha Alta
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Canal Captación'
+		dataType: string
+		lineageTag: f8314101-d939-45b0-afe1-a0000d836333
+		summarizeBy: none
+		sourceColumn: Canal Captación
+
+	column 'Primera Compra'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 493aa8bc-0b68-4811-8603-ebf5c30d648c
+		summarizeBy: none
+		sourceColumn: Primera Compra
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Última Compra'
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7adc5aae-e419-4e81-8ef3-befb99022348
+		summarizeBy: none
+		sourceColumn: Última Compra
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Recencia Días'
+		dataType: int64
+		formatString: #,0
+		lineageTag: 1e8c7f28-19bd-4546-ae0f-1923827ba57b
+		summarizeBy: none
+		sourceColumn: Recencia Días
+
+	column Frecuencia
+		dataType: int64
+		formatString: #,0
+		lineageTag: ac6abd7f-b139-4985-957b-1359069e2440
+		summarizeBy: none
+		sourceColumn: Frecuencia
+
+	column Monetario
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 873475da-c0a0-4e23-a758-5367890d991e
+		summarizeBy: none
+		sourceColumn: Monetario
+
+	column 'Puntaje R'
+		dataType: int64
+		formatString: 0
+		lineageTag: cf7a5bf4-2ed3-4430-b17c-12b83536dee0
+		summarizeBy: none
+		sourceColumn: Puntaje R
+
+	column 'Puntaje F'
+		dataType: int64
+		formatString: 0
+		lineageTag: a3f1eaf3-b93e-4c59-ac6d-af83c2b3b954
+		summarizeBy: none
+		sourceColumn: Puntaje F
+
+	column 'Puntaje M'
+		dataType: int64
+		formatString: 0
+		lineageTag: 98e94f20-b0d5-40c4-98fb-de8f99ed4734
+		summarizeBy: none
+		sourceColumn: Puntaje M
+
+	column 'Segmento RFM'
+		dataType: string
+		lineageTag: 7fdb6665-aab6-4a9e-947e-90eff3af6c24
+		summarizeBy: none
+		sourceColumn: Segmento RFM
+		sortByColumn: 'Orden Segmento RFM'
+
+	column 'Orden Segmento RFM'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aaa46157-99df-40f7-9323-842d66ca24c1
+		summarizeBy: none
+		sourceColumn: Orden Segmento RFM
+
+	column Cohorte
+		dataType: string
+		lineageTag: 23816ee9-f367-40b1-8e1d-b683632effc0
+		summarizeBy: none
+		sourceColumn: Cohorte
+
+	partition Clientes = m
+		mode: import
+		source =
+				let
+				    Origen = Csv.Document(File.Contents(RutaDatos & "dim_cliente.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Encabezados = Table.PromoteHeaders(Origen, [PromoteAllScalars = true]),
+				    // "en-US": los CSV usan punto decimal, sea cual sea la configuración regional del equipo
+				    Tipos = Table.TransformColumnTypes(Encabezados, {
+				        {"cliente_id", type text},
+				        {"nombre", type text},
+				        {"email", type text},
+				        {"segmento", type text},
+				        {"ciudad", type text},
+				        {"region", type text},
+				        {"fecha_alta", type date},
+				        {"canal_captacion", type text}}, "en-US"),
+				    // Resultado del modelo RFM (python/modelo_rfm.py)
+				    OrigenRFM = Csv.Document(File.Contents(RutaDatos & "cliente_rfm.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    TiposRFM = Table.TransformColumnTypes(Table.PromoteHeaders(OrigenRFM, [PromoteAllScalars = true]), {
+				        {"cliente_id", type text},
+				        {"primera_compra", type date},
+				        {"ultima_compra", type date},
+				        {"recencia_dias", Int64.Type},
+				        {"frecuencia", Int64.Type},
+				        {"monetario", type number},
+				        {"puntaje_r", Int64.Type},
+				        {"puntaje_f", Int64.Type},
+				        {"puntaje_m", Int64.Type},
+				        {"segmento_rfm", type text}}, "en-US"),
+				    ClavesRFM = Table.RenameColumns(TiposRFM, {{"cliente_id", "id_rfm"}}),
+				    Unido = Table.NestedJoin(Tipos, {"cliente_id"}, ClavesRFM, {"id_rfm"}, "rfm", JoinKind.LeftOuter),
+				    Expandido = Table.ExpandTableColumn(Unido, "rfm", {"primera_compra", "ultima_compra", "recencia_dias", "frecuencia", "monetario", "puntaje_r", "puntaje_f", "puntaje_m", "segmento_rfm"}),
+				    SinNulos = Table.ReplaceValue(Expandido, null, "Sin compras", Replacer.ReplaceValue, {"segmento_rfm"}),
+				    Retipado = Table.TransformColumnTypes(SinNulos, {{"primera_compra", type date}, {"ultima_compra", type date}, {"recencia_dias", Int64.Type}, {"frecuencia", Int64.Type}, {"monetario", type number}, {"puntaje_r", Int64.Type}, {"puntaje_f", Int64.Type}, {"puntaje_m", Int64.Type}, {"segmento_rfm", type text}}),
+				    Orden = Table.AddColumn(Retipado, "Orden Segmento RFM", each List.PositionOf({"Campeones", "Leales", "Recientes", "Necesitan atención", "En riesgo", "Hibernando", "Sin compras"}, [segmento_rfm]) + 1, Int64.Type),
+				    Cohorte = Table.AddColumn(Orden, "Cohorte", each if [primera_compra] = null then null else Date.ToText([primera_compra], "yyyy-MM"), type text),
+				    Renombrado = Table.RenameColumns(Cohorte, {
+				        {"cliente_id", "ClienteID"},
+				        {"nombre", "Cliente"},
+				        {"email", "Email"},
+				        {"segmento", "Segmento"},
+				        {"ciudad", "Ciudad Cliente"},
+				        {"region", "Región Cliente"},
+				        {"fecha_alta", "Fecha Alta"},
+				        {"canal_captacion", "Canal Captación"},
+				        {"primera_compra", "Primera Compra"},
+				        {"ultima_compra", "Última Compra"},
+				        {"recencia_dias", "Recencia Días"},
+				        {"frecuencia", "Frecuencia"},
+				        {"monetario", "Monetario"},
+				        {"puntaje_r", "Puntaje R"},
+				        {"puntaje_f", "Puntaje F"},
+				        {"puntaje_m", "Puntaje M"},
+				        {"segmento_rfm", "Segmento RFM"}})
+				in
+				    Renombrado
+

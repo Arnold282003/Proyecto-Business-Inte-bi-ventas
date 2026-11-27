@@ -1,0 +1,11 @@
+-- Carga completa con psql, desde la carpeta raíz del proyecto:
+--   psql -h localhost -U postgres -d novamarket -f sql/postgresql/cargar_todo.psql
+\set ON_ERROR_STOP on
+\encoding UTF8
+BEGIN;
+\i sql/postgresql/01_esquema.sql
+\i sql/postgresql/02_importar_csv.sql
+\i sql/postgresql/03_carga_modelo.sql
+\i sql/postgresql/04_vistas.sql
+COMMIT;
+SELECT COUNT(*) AS filas_fact_ventas FROM dw.fact_ventas;

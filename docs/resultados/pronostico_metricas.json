@@ -1,0 +1,51 @@
+{
+  "mejor_modelo": "regresion_log",
+  "un_paso_2025": {
+    "ingenuo_estacional": {
+      "mae": 38001.58,
+      "rmse": 45699.67,
+      "mape_pct": 10.64,
+      "sesgo_pct": -10.61
+    },
+    "estacional_tendencia": {
+      "mae": 31980.71,
+      "rmse": 35360.95,
+      "mape_pct": 10.21,
+      "sesgo_pct": 1.22
+    },
+    "regresion_log": {
+      "mae": 21652.01,
+      "rmse": 25980.63,
+      "mape_pct": 7.25,
+      "sesgo_pct": 2.34
+    }
+  },
+  "seis_meses_jul_dic_2025": {
+    "ingenuo_estacional": {
+      "mae": 50134.13,
+      "rmse": 55848.19,
+      "mape_pct": 13.28,
+      "sesgo_pct": -13.31
+    },
+    "estacional_tendencia": {
+      "mae": 24646.39,
+      "rmse": 29672.84,
+      "mape_pct": 7.33,
+      "sesgo_pct": -3.86
+    },
+    "regresion_log": {
+      "mae": 18609.89,
+      "rmse": 23452.61,
+      "mape_pct": 5.72,
+      "sesgo_pct": -1.29
+    }
+  },
+  "pronostico_ene_jun_2026": 2145388.72,
+  "real_ene_jun_2025": 1801437.83,
+  "escenarios_ene_jun_2026": {
+    "ingenuo_estacional": 1801437.83,
+    "estacional_tendencia": 2042632.7,
+    "regresion_log": 2145388.72
+  },
+  "nota": "El mejor modelo se eligió con el mismo backtest que se reporta, por lo que su error es algo optimista. Los datos son sintéticos, con patrones más regulares que los reales."
+}

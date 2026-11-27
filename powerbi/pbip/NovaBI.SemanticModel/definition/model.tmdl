@@ -1,0 +1,26 @@
+model Model
+	culture: es-ES
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	discourageImplicitMeasures
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["Calendario","Clientes","Productos","Tiendas","Ventas","Pronostico","RutaDatos"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table Calendario
+ref table Clientes
+ref table Productos
+ref table Tiendas
+ref table Ventas
+ref table Pronostico
+ref table 'Top N'
+ref table _Medidas
+
+ref cultureInfo es-ES
+

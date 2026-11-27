@@ -1,0 +1,364 @@
+// Todas las medidas para la VISTA DE CONSULTAS DAX de Power BI Desktop.
+// 1) Crea antes la tabla _Medidas, la tabla 'Top N' y la columna calculada (ver guía).
+// 2) Pega este archivo completo en una consulta nueva.
+// 3) Pulsa 'Actualizar modelo: agregar medidas' (aparece sobre DEFINE) y después aplica formatos.
+DEFINE
+
+    // ===== 01 Base =====
+    MEASURE '_Medidas'[Ventas Netas] =
+        SUM ( Ventas[Venta Neta] )
+    MEASURE '_Medidas'[Ventas Brutas] =
+        SUM ( Ventas[Venta Bruta] )
+    MEASURE '_Medidas'[Descuento Total] =
+        SUM ( Ventas[Descuento Monto] )
+    MEASURE '_Medidas'[% Descuento] =
+        DIVIDE ( [Descuento Total], [Ventas Brutas] )
+    MEASURE '_Medidas'[Costo Total] =
+        SUM ( Ventas[Costo Total] )
+    MEASURE '_Medidas'[Margen Bruto] =
+        SUM ( Ventas[Margen] )
+    MEASURE '_Medidas'[% Margen] =
+        DIVIDE ( [Margen Bruto], [Ventas Netas] )
+    MEASURE '_Medidas'[Unidades] =
+        SUM ( Ventas[Cantidad] )
+    MEASURE '_Medidas'[Pedidos] =
+        DISTINCTCOUNT ( Ventas[PedidoID] )
+    MEASURE '_Medidas'[Líneas de Venta] =
+        COUNTROWS ( Ventas )
+    MEASURE '_Medidas'[Clientes Activos] =
+        DISTINCTCOUNT ( Ventas[ClienteID] )
+    MEASURE '_Medidas'[Ticket Promedio] =
+        DIVIDE ( [Ventas Netas], [Pedidos] )
+    MEASURE '_Medidas'[Unidades por Pedido] =
+        DIVIDE ( [Unidades], [Pedidos] )
+    MEASURE '_Medidas'[Líneas por Pedido] =
+        DIVIDE ( [Líneas de Venta], [Pedidos] )
+    MEASURE '_Medidas'[Precio Neto Promedio] =
+        DIVIDE ( [Ventas Netas], [Unidades] )
+    MEASURE '_Medidas'[Venta por Cliente] =
+        DIVIDE ( [Ventas Netas], [Clientes Activos] )
+    MEASURE '_Medidas'[Pedidos por Cliente] =
+        DIVIDE ( [Pedidos], [Clientes Activos] )
+
+    // ===== 02 Comparación interanual =====
+    MEASURE '_Medidas'[Ventas AA] =
+        CALCULATE ( [Ventas Netas], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[Variación Ventas AA] =
+        IF (
+            NOT ISBLANK ( [Ventas AA] ) && NOT ISBLANK ( [Ventas Netas] ),
+            [Ventas Netas] - [Ventas AA]
+        )
+    MEASURE '_Medidas'[% Crecimiento Ventas AA] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ),
+            DIVIDE ( [Variación Ventas AA], [Ventas AA] )
+        )
+    MEASURE '_Medidas'[Margen AA] =
+        CALCULATE ( [Margen Bruto], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento Margen AA] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Margen Bruto] ),
+            DIVIDE ( [Margen Bruto] - [Margen AA], [Margen AA] )
+        )
+    MEASURE '_Medidas'[% Margen AA] =
+        CALCULATE ( [% Margen], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[Variación % Margen (pp)] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [% Margen AA] ) && NOT ISBLANK ( [% Margen] ),
+            ( [% Margen] - [% Margen AA] ) * 100
+        )
+    MEASURE '_Medidas'[Pedidos AA] =
+        CALCULATE ( [Pedidos], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento Pedidos AA] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Pedidos] ),
+            DIVIDE ( [Pedidos] - [Pedidos AA], [Pedidos AA] )
+        )
+    MEASURE '_Medidas'[Ticket Promedio AA] =
+        CALCULATE ( [Ticket Promedio], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento Ticket AA] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ticket Promedio] ),
+            DIVIDE ( [Ticket Promedio] - [Ticket Promedio AA], [Ticket Promedio AA] )
+        )
+    MEASURE '_Medidas'[Clientes Activos AA] =
+        CALCULATE ( [Clientes Activos], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento Clientes AA] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Clientes Activos] ),
+            DIVIDE ( [Clientes Activos] - [Clientes Activos AA], [Clientes Activos AA] )
+        )
+    MEASURE '_Medidas'[Ventas Mes Anterior] =
+        CALCULATE ( [Ventas Netas], DATEADD ( Calendario[Fecha], -1, MONTH ) )
+    MEASURE '_Medidas'[% Crecimiento Mensual] =
+        IF (
+            HASONEVALUE ( Calendario[Año Mes] ) && NOT ISBLANK ( [Ventas Netas] ),
+            DIVIDE ( [Ventas Netas] - [Ventas Mes Anterior], [Ventas Mes Anterior] )
+        )
+
+    // ===== 03 Acumulados y tendencia =====
+    MEASURE '_Medidas'[Ventas YTD] =
+        TOTALYTD ( [Ventas Netas], Calendario[Fecha] )
+    MEASURE '_Medidas'[Ventas YTD AA] =
+        CALCULATE ( [Ventas YTD], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento YTD] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas Netas] ),
+            DIVIDE ( [Ventas YTD] - [Ventas YTD AA], [Ventas YTD AA] )
+        )
+    MEASURE '_Medidas'[Margen YTD] =
+        TOTALYTD ( [Margen Bruto], Calendario[Fecha] )
+    MEASURE '_Medidas'[Margen YTD AA] =
+        CALCULATE ( [Margen YTD], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+    MEASURE '_Medidas'[% Crecimiento Margen YTD] =
+        IF (
+            HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Margen Bruto] ),
+            DIVIDE ( [Margen YTD] - [Margen YTD AA], [Margen YTD AA] )
+        )
+    MEASURE '_Medidas'[Ventas QTD] =
+        TOTALQTD ( [Ventas Netas], Calendario[Fecha] )
+    MEASURE '_Medidas'[Ventas MTD] =
+        TOTALMTD ( [Ventas Netas], Calendario[Fecha] )
+    MEASURE '_Medidas'[Ventas Últimos 12 Meses] =
+        CALCULATE (
+            [Ventas Netas],
+            DATESINPERIOD ( Calendario[Fecha], MAX ( Calendario[Fecha] ), -12, MONTH )
+        )
+    MEASURE '_Medidas'[Ventas Media Móvil 3M] =
+        VAR UltimaFecha = MAX ( Calendario[Fecha] )
+        VAR Periodo = DATESINPERIOD ( Calendario[Fecha], UltimaFecha, -3, MONTH )
+        VAR MesesConDatos =
+            CALCULATE (
+                COUNTROWS ( FILTER ( VALUES ( Calendario[Año Mes] ), NOT ISBLANK ( [Ventas Netas] ) ) ),
+                Periodo
+            )
+        RETURN
+            IF (
+                MesesConDatos = 3 && NOT ISBLANK ( [Ventas Netas] ),
+                DIVIDE ( CALCULATE ( [Ventas Netas], Periodo ), 3 )
+            )
+
+    // ===== 04 Participación =====
+    MEASURE '_Medidas'[% Part. del Total] =
+        DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], ALLSELECTED () ) )
+    MEASURE '_Medidas'[% Part. del Margen] =
+        DIVIDE ( [Margen Bruto], CALCULATE ( [Margen Bruto], ALLSELECTED () ) )
+    MEASURE '_Medidas'[% Part. Categoría] =
+        DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Productos ) ) )
+    MEASURE '_Medidas'[% Part. dentro de Categoría] =
+        DIVIDE (
+            [Ventas Netas],
+            CALCULATE ( [Ventas Netas], ALLEXCEPT ( Productos, Productos[Categoría] ) )
+        )
+    MEASURE '_Medidas'[% Part. Región] =
+        DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Tiendas[Región] ) ) )
+    MEASURE '_Medidas'[% Part. Canal] =
+        DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Tiendas[Canal] ) ) )
+
+    // ===== 05 Top N =====
+    MEASURE '_Medidas'[Valor Top N] =
+        SELECTEDVALUE ( 'Top N'[Top N], 10 )
+    MEASURE '_Medidas'[Ranking Producto] =
+        IF (
+            HASONEVALUE ( Productos[Producto] ) && NOT ISBLANK ( [Ventas Netas] ),
+            RANKX ( ALLSELECTED ( Productos ), [Ventas Netas], , DESC, DENSE )
+        )
+    MEASURE '_Medidas'[Es Top N Producto] =
+        IF ( NOT ISBLANK ( [Ranking Producto] ) && [Ranking Producto] <= [Valor Top N], 1, 0 )
+    MEASURE '_Medidas'[Ventas Top N Productos] =
+        VAR N = [Valor Top N]
+        VAR Mejores = TOPN ( N, ALLSELECTED ( Productos ), [Ventas Netas], DESC )
+        RETURN
+            CALCULATE ( [Ventas Netas], KEEPFILTERS ( Mejores ) )
+    MEASURE '_Medidas'[% Concentración Top N Productos] =
+        DIVIDE (
+            [Ventas Top N Productos],
+            CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+        )
+    MEASURE '_Medidas'[Ranking Cliente] =
+        IF (
+            HASONEVALUE ( Clientes[ClienteID] ) && NOT ISBLANK ( [Ventas Netas] ),
+            RANKX ( ALLSELECTED ( Clientes ), [Ventas Netas], , DESC, DENSE )
+        )
+    MEASURE '_Medidas'[Es Top N Cliente] =
+        IF ( NOT ISBLANK ( [Ranking Cliente] ) && [Ranking Cliente] <= [Valor Top N], 1, 0 )
+    MEASURE '_Medidas'[Ventas Top N Clientes] =
+        VAR N = [Valor Top N]
+        VAR Mejores = TOPN ( N, ALLSELECTED ( Clientes ), [Ventas Netas], DESC )
+        RETURN
+            CALCULATE ( [Ventas Netas], KEEPFILTERS ( Mejores ) )
+    MEASURE '_Medidas'[% Concentración Top N Clientes] =
+        DIVIDE (
+            [Ventas Top N Clientes],
+            CALCULATE ( [Ventas Netas], ALLSELECTED ( Clientes ) )
+        )
+
+    // ===== 06 Clientes =====
+    MEASURE '_Medidas'[Clientes Nuevos] =
+        VAR Inicio = MIN ( Calendario[Fecha] )
+        VAR Fin = MAX ( Calendario[Fecha] )
+        RETURN
+            CALCULATE (
+                [Clientes Activos],
+                KEEPFILTERS (
+                    FILTER (
+                        ALL ( Clientes[Primera Compra] ),
+                        Clientes[Primera Compra] >= Inicio && Clientes[Primera Compra] <= Fin
+                    )
+                )
+            )
+    MEASURE '_Medidas'[Clientes Recurrentes] =
+        [Clientes Activos] - [Clientes Nuevos]
+    MEASURE '_Medidas'[% Clientes Recurrentes] =
+        DIVIDE ( [Clientes Recurrentes], [Clientes Activos] )
+    MEASURE '_Medidas'[Ventas Clientes Nuevos] =
+        VAR Inicio = MIN ( Calendario[Fecha] )
+        VAR Fin = MAX ( Calendario[Fecha] )
+        RETURN
+            CALCULATE (
+                [Ventas Netas],
+                KEEPFILTERS (
+                    FILTER (
+                        ALL ( Clientes[Primera Compra] ),
+                        Clientes[Primera Compra] >= Inicio && Clientes[Primera Compra] <= Fin
+                    )
+                )
+            )
+    MEASURE '_Medidas'[Ventas Clientes Recurrentes] =
+        [Ventas Netas] - [Ventas Clientes Nuevos]
+    MEASURE '_Medidas'[% Retención Cohorte] =
+        VAR ClientesIniciales =
+            CALCULATE ( [Clientes Activos], Ventas[Meses desde Primera Compra] = 0 )
+        RETURN
+            DIVIDE ( [Clientes Activos], ClientesIniciales )
+    MEASURE '_Medidas'[Total Clientes] =
+        COUNTROWS ( Clientes )
+    MEASURE '_Medidas'[% Part. Clientes] =
+        DIVIDE ( [Total Clientes], CALCULATE ( [Total Clientes], ALLSELECTED ( Clientes ) ) )
+
+    // ===== 07 Rentabilidad =====
+    MEASURE '_Medidas'[Líneas con Pérdida] =
+        IF ( NOT ISBLANK ( [Líneas de Venta] ), CALCULATE ( [Líneas de Venta], KEEPFILTERS ( Ventas[Margen] < 0 ) ) + 0 )
+    MEASURE '_Medidas'[% Líneas con Pérdida] =
+        DIVIDE ( [Líneas con Pérdida], [Líneas de Venta] )
+    MEASURE '_Medidas'[Pérdida en Líneas Negativas] =
+        CALCULATE ( [Margen Bruto], KEEPFILTERS ( Ventas[Margen] < 0 ) )
+    MEASURE '_Medidas'[Ventas con Descuento] =
+        CALCULATE ( [Ventas Netas], KEEPFILTERS ( Ventas[Descuento %] > 0 ) )
+    MEASURE '_Medidas'[% Ventas con Descuento] =
+        DIVIDE ( [Ventas con Descuento], [Ventas Netas] )
+    MEASURE '_Medidas'[Efecto Tasa Margen (pp)] =
+        VAR TotalActual = CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+        RETURN
+            IF (
+                HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas AA] ),
+                100
+                    * SUMX (
+                        VALUES ( Productos[Categoría] ),
+                        DIVIDE ( [Ventas Netas], TotalActual ) * ( [% Margen] - [% Margen AA] )
+                    )
+            )
+    MEASURE '_Medidas'[Efecto Mezcla Margen (pp)] =
+        VAR TotalActual = CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+        VAR TotalAnterior = CALCULATE ( [Ventas AA], ALLSELECTED ( Productos ) )
+        RETURN
+            IF (
+                HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas AA] ),
+                100
+                    * SUMX (
+                        VALUES ( Productos[Categoría] ),
+                        ( DIVIDE ( [Ventas Netas], TotalActual ) - DIVIDE ( [Ventas AA], TotalAnterior ) )
+                            * [% Margen AA]
+                    )
+            )
+
+    // ===== 08 Metas =====
+    MEASURE '_Medidas'[Meta Ventas] =
+        [Ventas AA] * 1.10
+    MEASURE '_Medidas'[% Cumplimiento Meta] =
+        IF ( HASONEVALUE ( Calendario[Año] ), DIVIDE ( [Ventas Netas], [Meta Ventas] ) )
+
+    // ===== 09 Pronóstico =====
+    MEASURE '_Medidas'[Real (serie pronóstico)] =
+        SUM ( Pronostico[Ventas Reales] )
+    MEASURE '_Medidas'[Ventas Pronosticadas] =
+        SUM ( Pronostico[Pronóstico] )
+    MEASURE '_Medidas'[Pronóstico Límite Inferior] =
+        SUM ( Pronostico[Límite Inferior] )
+    MEASURE '_Medidas'[Pronóstico Límite Superior] =
+        SUM ( Pronostico[Límite Superior] )
+
+    // ===== 10 Formato y textos =====
+    MEASURE '_Medidas'[Color Crecimiento Ventas] =
+        IF ( [% Crecimiento Ventas AA] >= 0, "#006300", "#D03B3B" )
+    MEASURE '_Medidas'[Color Variación Margen] =
+        IF ( [Variación % Margen (pp)] >= 0, "#006300", "#D03B3B" )
+    MEASURE '_Medidas'[Color Margen] =
+        SWITCH (
+            TRUE (),
+            ISBLANK ( [% Margen] ), BLANK (),
+            [% Margen] < 0.15, "#D03B3B",
+            [% Margen] < 0.25, "#EDA100",
+            "#006300"
+        )
+    MEASURE '_Medidas'[Texto Crecimiento Ventas] =
+        VAR Crecimiento = [% Crecimiento Ventas AA]
+        RETURN
+            IF (
+                ISBLANK ( Crecimiento ),
+                "Sin año de comparación",
+                IF ( Crecimiento >= 0, "▲ ", "▼ " )
+                    & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+            )
+    MEASURE '_Medidas'[Texto Variación Margen] =
+        VAR Cambio = [Variación % Margen (pp)]
+        RETURN
+            IF (
+                ISBLANK ( Cambio ),
+                "Sin año de comparación",
+                IF ( Cambio >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Cambio ), "0.00", "en-US" ) & " pp vs año anterior"
+            )
+    MEASURE '_Medidas'[Texto Crecimiento Margen] =
+        VAR Crecimiento = [% Crecimiento Margen AA]
+        RETURN
+            IF (
+                ISBLANK ( Crecimiento ),
+                "Sin año de comparación",
+                IF ( Crecimiento >= 0, "▲ ", "▼ " )
+                    & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+            )
+    MEASURE '_Medidas'[Texto Crecimiento Pedidos] =
+        VAR Crecimiento = [% Crecimiento Pedidos AA]
+        RETURN
+            IF (
+                ISBLANK ( Crecimiento ),
+                "Sin año de comparación",
+                IF ( Crecimiento >= 0, "▲ ", "▼ " )
+                    & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+            )
+    MEASURE '_Medidas'[Texto Crecimiento Ticket] =
+        VAR Crecimiento = [% Crecimiento Ticket AA]
+        RETURN
+            IF (
+                ISBLANK ( Crecimiento ),
+                "Sin año de comparación",
+                IF ( Crecimiento >= 0, "▲ ", "▼ " )
+                    & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+            )
+    MEASURE '_Medidas'[Título Periodo] =
+        "Resultados "
+            & IF (
+                HASONEVALUE ( Calendario[Año] ),
+                FORMAT ( SELECTEDVALUE ( Calendario[Año] ), "0" ),
+                "2023-2025"
+            )
+    MEASURE '_Medidas'[Texto Última Fecha] =
+        "Datos hasta " & FORMAT ( CALCULATE ( MAX ( Ventas[Fecha] ), REMOVEFILTERS () ), "dd/mm/yyyy" )
+
+EVALUATE
+    ROW (
+        "Ventas Netas", [Ventas Netas],
+        "Margen Bruto", [Margen Bruto],
+        "% Margen", [% Margen],
+        "Pedidos", [Pedidos]
+    )

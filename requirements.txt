@@ -1,0 +1,12 @@
+# Probado con Python 3.12 en Windows
+pandas==2.3.3
+numpy==2.2.2
+matplotlib==3.10.9
+
+# Ejecución del notebook
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+
+# Solo para cargar PostgreSQL desde Python (SQLite no necesita paquetes)
+psycopg2-binary==2.9.13

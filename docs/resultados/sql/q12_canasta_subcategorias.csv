@@ -1,0 +1,16 @@
+sub_a,sub_b,pedidos_juntos,soporte_pct,lift
+Accesorios,Papelería,2920,7.4,0.88
+Accesorios,Organización,1686,4.27,0.91
+Accesorios,Audio,1588,4.02,0.83
+Organización,Papelería,1498,3.79,1.0
+Audio,Papelería,1376,3.48,0.9
+Accesorios,Textiles,1309,3.32,0.69
+Accesorios,Sillas,1046,2.65,0.86
+Accesorios,Iluminación,1020,2.58,0.7
+Papelería,Textiles,984,2.49,0.65
+Papelería,Sillas,960,2.43,0.98
+Accesorios,Cocina,951,2.41,0.7
+Accesorios,Monitores,840,2.13,0.82
+Audio,Organización,798,2.02,0.93
+Accesorios,Decoración,786,1.99,0.68
+Iluminación,Papelería,781,1.98,0.67

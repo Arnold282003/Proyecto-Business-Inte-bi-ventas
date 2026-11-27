@@ -1,0 +1,656 @@
+table _Medidas
+	lineageTag: 211e1db5-4d1d-4e4a-8e1d-9cb53cfd5bdc
+
+	/// Ventas después de descuentos.
+	measure 'Ventas Netas' = SUM ( Ventas[Venta Neta] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 01 Base
+		lineageTag: d49c69b0-eb18-459c-9a94-85696bad1b4b
+
+	/// Ventas antes de descuentos.
+	measure 'Ventas Brutas' = SUM ( Ventas[Venta Bruta] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 01 Base
+		lineageTag: c7bad8b4-d8db-4e95-9ddc-a9a4fca0e812
+
+	measure 'Descuento Total' = SUM ( Ventas[Descuento Monto] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 01 Base
+		lineageTag: 29172b06-c62d-437b-b355-041a17ed90fc
+
+	/// Descuento efectivo ponderado.
+	measure '% Descuento' = DIVIDE ( [Descuento Total], [Ventas Brutas] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 01 Base
+		lineageTag: 7016bcb9-2bec-47fa-9fa6-c7ca221272ad
+
+	measure 'Costo Total' = SUM ( Ventas[Costo Total] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 01 Base
+		lineageTag: 1406d256-d192-4e2d-9549-46d974f1a25e
+
+	/// Venta neta menos costo del producto.
+	measure 'Margen Bruto' = SUM ( Ventas[Margen] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 01 Base
+		lineageTag: 32037ee8-becc-4fe9-8c7b-9e606d3e4c2e
+
+	measure '% Margen' = DIVIDE ( [Margen Bruto], [Ventas Netas] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 01 Base
+		lineageTag: 1713ec4d-acdb-4e85-99d6-9417184b32e0
+
+	measure Unidades = SUM ( Ventas[Cantidad] )
+		formatString: #,0
+		displayFolder: 01 Base
+		lineageTag: 1c87f313-1437-47fe-98db-82a9d04ff241
+
+	measure Pedidos = DISTINCTCOUNT ( Ventas[PedidoID] )
+		formatString: #,0
+		displayFolder: 01 Base
+		lineageTag: 1b9ea76a-ee6d-4bdb-8349-3f6e7d1cd4e2
+
+	measure 'Líneas de Venta' = COUNTROWS ( Ventas )
+		formatString: #,0
+		displayFolder: 01 Base
+		lineageTag: 687da813-839e-40aa-95e5-b6019f8435c3
+
+	/// Clientes con al menos una compra.
+	measure 'Clientes Activos' = DISTINCTCOUNT ( Ventas[ClienteID] )
+		formatString: #,0
+		displayFolder: 01 Base
+		lineageTag: 1849c69e-2f41-46a3-b495-97f953246232
+
+	/// Venta neta por pedido.
+	measure 'Ticket Promedio' = DIVIDE ( [Ventas Netas], [Pedidos] )
+		formatString: \$ #,0.00
+		displayFolder: 01 Base
+		lineageTag: 5af65e08-101b-4f5b-b79f-edf2b466ff0a
+
+	measure 'Unidades por Pedido' = DIVIDE ( [Unidades], [Pedidos] )
+		formatString: #,0.00
+		displayFolder: 01 Base
+		lineageTag: 58e69a00-7908-4895-aaa9-3eb0ed85b623
+
+	measure 'Líneas por Pedido' = DIVIDE ( [Líneas de Venta], [Pedidos] )
+		formatString: #,0.00
+		displayFolder: 01 Base
+		lineageTag: ad3e4eab-5054-41c5-b2c6-61deb3a4f244
+
+	measure 'Precio Neto Promedio' = DIVIDE ( [Ventas Netas], [Unidades] )
+		formatString: \$ #,0.00
+		displayFolder: 01 Base
+		lineageTag: ae6ccf16-5769-4b9f-84eb-d2356a7aa6be
+
+	measure 'Venta por Cliente' = DIVIDE ( [Ventas Netas], [Clientes Activos] )
+		formatString: \$ #,0.00
+		displayFolder: 01 Base
+		lineageTag: 22eab321-fda4-40a5-acd6-98e2a8e152eb
+
+	measure 'Pedidos por Cliente' = DIVIDE ( [Pedidos], [Clientes Activos] )
+		formatString: #,0.00
+		displayFolder: 01 Base
+		lineageTag: 7c321141-fbc2-40d8-8390-6c015380236d
+
+	/// Mismo periodo del año anterior.
+	measure 'Ventas AA' = CALCULATE ( [Ventas Netas], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: 4d246a3a-a15a-4a34-82ec-88f535038bbd
+
+	measure 'Variación Ventas AA' =
+			IF (
+			    NOT ISBLANK ( [Ventas AA] ) && NOT ISBLANK ( [Ventas Netas] ),
+			    [Ventas Netas] - [Ventas AA]
+			)
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: 5d31674e-67d7-45af-a33e-b7cf5d6fd2dc
+
+	/// En blanco si hay varios años a la vez (la comparación no tendría sentido).
+	measure '% Crecimiento Ventas AA' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ),
+			    DIVIDE ( [Variación Ventas AA], [Ventas AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: bd5fd9aa-debf-4587-b347-3f269a4f510b
+
+	measure 'Margen AA' = CALCULATE ( [Margen Bruto], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: ed1eac29-bd4b-481a-8aa7-14252db8ede9
+
+	measure '% Crecimiento Margen AA' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Margen Bruto] ),
+			    DIVIDE ( [Margen Bruto] - [Margen AA], [Margen AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: c4bb1455-9c85-4a62-b5c8-8b8a72c9c2a1
+
+	measure '% Margen AA' = CALCULATE ( [% Margen], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: bb194ce2-10bd-489b-8da0-f9ebdd202418
+
+	/// Diferencia en puntos porcentuales.
+	measure 'Variación % Margen (pp)' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [% Margen AA] ) && NOT ISBLANK ( [% Margen] ),
+			    ( [% Margen] - [% Margen AA] ) * 100
+			)
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		displayFolder: 02 Comparación interanual
+		lineageTag: b029e2a3-b0ec-4992-a787-9b1830523ac0
+
+	measure 'Pedidos AA' = CALCULATE ( [Pedidos], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: 0de10167-0ce6-4330-b1f2-b4893af81184
+
+	measure '% Crecimiento Pedidos AA' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Pedidos] ),
+			    DIVIDE ( [Pedidos] - [Pedidos AA], [Pedidos AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: 7b5d8d9b-9ae2-48b8-9e2e-8e6e604a540e
+
+	measure 'Ticket Promedio AA' = CALCULATE ( [Ticket Promedio], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: \$ #,0.00
+		displayFolder: 02 Comparación interanual
+		lineageTag: 12049fb7-0874-4244-9d50-cdb152b3e363
+
+	measure '% Crecimiento Ticket AA' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ticket Promedio] ),
+			    DIVIDE ( [Ticket Promedio] - [Ticket Promedio AA], [Ticket Promedio AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: 6a138d68-c319-4492-b1df-6e06416a9142
+
+	measure 'Clientes Activos AA' = CALCULATE ( [Clientes Activos], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: 5c25a92d-a216-4558-bc29-e17c9dc995ed
+
+	measure '% Crecimiento Clientes AA' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Clientes Activos] ),
+			    DIVIDE ( [Clientes Activos] - [Clientes Activos AA], [Clientes Activos AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: bac3c8b0-bab5-445c-8eff-58d43d5b59ac
+
+	measure 'Ventas Mes Anterior' = CALCULATE ( [Ventas Netas], DATEADD ( Calendario[Fecha], -1, MONTH ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 02 Comparación interanual
+		lineageTag: 4246b537-06f7-45d2-a89a-707f5ca873e8
+
+	/// Usar con el mes en el eje.
+	measure '% Crecimiento Mensual' =
+			IF (
+			    HASONEVALUE ( Calendario[Año Mes] ) && NOT ISBLANK ( [Ventas Netas] ),
+			    DIVIDE ( [Ventas Netas] - [Ventas Mes Anterior], [Ventas Mes Anterior] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 02 Comparación interanual
+		lineageTag: b23f36f7-4a3f-4238-ac0b-5dd7da914032
+
+	/// Acumulado del año.
+	measure 'Ventas YTD' = TOTALYTD ( [Ventas Netas], Calendario[Fecha] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 12815b0b-8016-423f-bec2-ef4b969ee8a8
+
+	measure 'Ventas YTD AA' = CALCULATE ( [Ventas YTD], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: f5cc6de2-2111-4f35-9732-6fbede6e740e
+
+	measure '% Crecimiento YTD' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas Netas] ),
+			    DIVIDE ( [Ventas YTD] - [Ventas YTD AA], [Ventas YTD AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 9b3a756b-9620-43c2-ac4f-f7abedbd0d0e
+
+	measure 'Margen YTD' = TOTALYTD ( [Margen Bruto], Calendario[Fecha] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: ee681dfa-6641-4f61-98d4-39567dcd0e97
+
+	measure 'Margen YTD AA' = CALCULATE ( [Margen YTD], SAMEPERIODLASTYEAR ( Calendario[Fecha] ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 7296f68c-6a95-42aa-b9b1-89de9a4e1e5f
+
+	measure '% Crecimiento Margen YTD' =
+			IF (
+			    HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Margen Bruto] ),
+			    DIVIDE ( [Margen YTD] - [Margen YTD AA], [Margen YTD AA] )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: b532bb05-091f-461f-a958-6116cf0277a7
+
+	measure 'Ventas QTD' = TOTALQTD ( [Ventas Netas], Calendario[Fecha] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 6aaa6bc5-80ae-488e-918f-259b3ad34833
+
+	measure 'Ventas MTD' = TOTALMTD ( [Ventas Netas], Calendario[Fecha] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 0e315f05-b8cb-4ca6-8af6-befa7d25b6d7
+
+	measure 'Ventas Últimos 12 Meses' =
+			CALCULATE (
+			    [Ventas Netas],
+			    DATESINPERIOD ( Calendario[Fecha], MAX ( Calendario[Fecha] ), -12, MONTH )
+			)
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 4f0f484f-0170-4909-ac18-2fdda856937a
+
+	/// Promedio mensual de los últimos 3 meses; usar con el mes en el eje.
+	measure 'Ventas Media Móvil 3M' =
+			VAR UltimaFecha = MAX ( Calendario[Fecha] )
+			VAR Periodo = DATESINPERIOD ( Calendario[Fecha], UltimaFecha, -3, MONTH )
+			VAR MesesConDatos =
+			    CALCULATE (
+			        COUNTROWS ( FILTER ( VALUES ( Calendario[Año Mes] ), NOT ISBLANK ( [Ventas Netas] ) ) ),
+			        Periodo
+			    )
+			RETURN
+			    IF (
+			        MesesConDatos = 3 && NOT ISBLANK ( [Ventas Netas] ),
+			        DIVIDE ( CALCULATE ( [Ventas Netas], Periodo ), 3 )
+			    )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 03 Acumulados y tendencia
+		lineageTag: 7f559c59-0fb6-4b64-853a-90f27dca8c80
+
+	/// Respecto al total visible (respeta segmentadores).
+	measure '% Part. del Total' = DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], ALLSELECTED () ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: 7c528681-3508-44cf-9dfe-dba6ad8be5a1
+
+	measure '% Part. del Margen' = DIVIDE ( [Margen Bruto], CALCULATE ( [Margen Bruto], ALLSELECTED () ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: dc63484b-a5d1-4260-9fe3-26e48c2a64af
+
+	measure '% Part. Categoría' = DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Productos ) ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: 7987b2f5-acb5-4be8-8a84-7291c292746a
+
+	/// Peso de un producto dentro de su categoría.
+	measure '% Part. dentro de Categoría' =
+			DIVIDE (
+			    [Ventas Netas],
+			    CALCULATE ( [Ventas Netas], ALLEXCEPT ( Productos, Productos[Categoría] ) )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: 9a4cad7b-3937-49b7-95ca-2e25433fa444
+
+	measure '% Part. Región' = DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Tiendas[Región] ) ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: 7c022015-ebce-46e5-9944-3def6347afe9
+
+	measure '% Part. Canal' = DIVIDE ( [Ventas Netas], CALCULATE ( [Ventas Netas], REMOVEFILTERS ( Tiendas[Canal] ) ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 04 Participación
+		lineageTag: 4058f70e-443e-449c-ac23-e2dc9f1afb8c
+
+	/// Valor elegido en el segmentador Top N.
+	measure 'Valor Top N' = SELECTEDVALUE ( 'Top N'[Top N], 10 )
+		formatString: #,0
+		displayFolder: 05 Top N
+		lineageTag: 6afdd62f-31d5-43bb-bea9-e05d27c15580
+
+	measure 'Ranking Producto' =
+			IF (
+			    HASONEVALUE ( Productos[Producto] ) && NOT ISBLANK ( [Ventas Netas] ),
+			    RANKX ( ALLSELECTED ( Productos ), [Ventas Netas], , DESC, DENSE )
+			)
+		formatString: #,0
+		displayFolder: 05 Top N
+		lineageTag: f3ce54a2-7aa4-4a54-b70c-a3b2122db875
+
+	/// Filtro de nivel visual: es 1.
+	measure 'Es Top N Producto' = IF ( NOT ISBLANK ( [Ranking Producto] ) && [Ranking Producto] <= [Valor Top N], 1, 0 )
+		formatString: 0
+		displayFolder: 05 Top N
+		lineageTag: 39f9a6ca-9367-453b-8c93-5dc90f3a1032
+
+	measure 'Ventas Top N Productos' =
+			VAR N = [Valor Top N]
+			VAR Mejores = TOPN ( N, ALLSELECTED ( Productos ), [Ventas Netas], DESC )
+			RETURN
+			    CALCULATE ( [Ventas Netas], KEEPFILTERS ( Mejores ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 05 Top N
+		lineageTag: 96f22011-59bf-47bc-a2db-71df5ca37629
+
+	measure '% Concentración Top N Productos' =
+			DIVIDE (
+			    [Ventas Top N Productos],
+			    CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 05 Top N
+		lineageTag: 8a2c9812-35cf-4146-be72-411fc70e1f80
+
+	/// La tabla visual debe incluir ClienteID.
+	measure 'Ranking Cliente' =
+			IF (
+			    HASONEVALUE ( Clientes[ClienteID] ) && NOT ISBLANK ( [Ventas Netas] ),
+			    RANKX ( ALLSELECTED ( Clientes ), [Ventas Netas], , DESC, DENSE )
+			)
+		formatString: #,0
+		displayFolder: 05 Top N
+		lineageTag: b89f6124-73d7-4339-a452-2f716cca9f25
+
+	measure 'Es Top N Cliente' = IF ( NOT ISBLANK ( [Ranking Cliente] ) && [Ranking Cliente] <= [Valor Top N], 1, 0 )
+		formatString: 0
+		displayFolder: 05 Top N
+		lineageTag: 3a52ed3f-100a-464d-af03-3253296c43a1
+
+	measure 'Ventas Top N Clientes' =
+			VAR N = [Valor Top N]
+			VAR Mejores = TOPN ( N, ALLSELECTED ( Clientes ), [Ventas Netas], DESC )
+			RETURN
+			    CALCULATE ( [Ventas Netas], KEEPFILTERS ( Mejores ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 05 Top N
+		lineageTag: a3ff98b1-783f-41d7-9d28-f1fb6a6b12c1
+
+	measure '% Concentración Top N Clientes' =
+			DIVIDE (
+			    [Ventas Top N Clientes],
+			    CALCULATE ( [Ventas Netas], ALLSELECTED ( Clientes ) )
+			)
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 05 Top N
+		lineageTag: 7a18ebd1-7b9f-4b5b-8f63-191df6b35100
+
+	/// Su primera compra observada cae dentro del periodo.
+	measure 'Clientes Nuevos' =
+			VAR Inicio = MIN ( Calendario[Fecha] )
+			VAR Fin = MAX ( Calendario[Fecha] )
+			RETURN
+			    CALCULATE (
+			        [Clientes Activos],
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( Clientes[Primera Compra] ),
+			                Clientes[Primera Compra] >= Inicio && Clientes[Primera Compra] <= Fin
+			            )
+			        )
+			    )
+		formatString: #,0
+		displayFolder: 06 Clientes
+		lineageTag: 5dfc7a10-8019-4849-8c21-c6f2355c7b48
+
+	measure 'Clientes Recurrentes' = [Clientes Activos] - [Clientes Nuevos]
+		formatString: #,0
+		displayFolder: 06 Clientes
+		lineageTag: 281ced65-c484-4d50-b898-e2035f4ba082
+
+	measure '% Clientes Recurrentes' = DIVIDE ( [Clientes Recurrentes], [Clientes Activos] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 06 Clientes
+		lineageTag: 29963e10-b28f-43bd-b842-12e0400ff7cb
+
+	measure 'Ventas Clientes Nuevos' =
+			VAR Inicio = MIN ( Calendario[Fecha] )
+			VAR Fin = MAX ( Calendario[Fecha] )
+			RETURN
+			    CALCULATE (
+			        [Ventas Netas],
+			        KEEPFILTERS (
+			            FILTER (
+			                ALL ( Clientes[Primera Compra] ),
+			                Clientes[Primera Compra] >= Inicio && Clientes[Primera Compra] <= Fin
+			            )
+			        )
+			    )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 06 Clientes
+		lineageTag: e77327d1-daf1-4ac0-ae76-c0d7b1bec8e7
+
+	measure 'Ventas Clientes Recurrentes' = [Ventas Netas] - [Ventas Clientes Nuevos]
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 06 Clientes
+		lineageTag: e5da2dfe-dce2-42ee-9da3-42b3d8c5924b
+
+	/// Matriz: filas Clientes[Cohorte], columnas Ventas[Meses desde Primera Compra]. Sin filtro de año.
+	measure '% Retención Cohorte' =
+			VAR ClientesIniciales =
+			    CALCULATE ( [Clientes Activos], Ventas[Meses desde Primera Compra] = 0 )
+			RETURN
+			    DIVIDE ( [Clientes Activos], ClientesIniciales )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 06 Clientes
+		lineageTag: b78c13d5-47ed-410d-9f63-ed5754571f4f
+
+	/// Clientes registrados (hayan comprado o no).
+	measure 'Total Clientes' = COUNTROWS ( Clientes )
+		formatString: #,0
+		displayFolder: 06 Clientes
+		lineageTag: 6814c9e2-b302-44b5-b4a2-a7b266564297
+
+	/// Peso en número de clientes (para comparar con el peso en ventas por segmento RFM).
+	measure '% Part. Clientes' = DIVIDE ( [Total Clientes], CALCULATE ( [Total Clientes], ALLSELECTED ( Clientes ) ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 06 Clientes
+		lineageTag: 627609bf-a8c1-4321-9e2b-cbc962716648
+
+	measure 'Líneas con Pérdida' = IF ( NOT ISBLANK ( [Líneas de Venta] ), CALCULATE ( [Líneas de Venta], KEEPFILTERS ( Ventas[Margen] < 0 ) ) + 0 )
+		formatString: #,0
+		displayFolder: 07 Rentabilidad
+		lineageTag: 0b806d4f-2e7f-47c4-bb54-bf47d42eeece
+
+	measure '% Líneas con Pérdida' = DIVIDE ( [Líneas con Pérdida], [Líneas de Venta] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 07 Rentabilidad
+		lineageTag: bff276a2-ea25-4692-9481-13f3436ca1e9
+
+	measure 'Pérdida en Líneas Negativas' = CALCULATE ( [Margen Bruto], KEEPFILTERS ( Ventas[Margen] < 0 ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 07 Rentabilidad
+		lineageTag: 5739426e-c258-491d-a7ae-daba7faacadc
+
+	measure 'Ventas con Descuento' = CALCULATE ( [Ventas Netas], KEEPFILTERS ( Ventas[Descuento %] > 0 ) )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 07 Rentabilidad
+		lineageTag: d617ce8b-de0a-4518-a55a-376a3afd61a5
+
+	measure '% Ventas con Descuento' = DIVIDE ( [Ventas con Descuento], [Ventas Netas] )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 07 Rentabilidad
+		lineageTag: 459083af-7151-4c5e-8f1b-eee30feaa472
+
+	/// Parte del cambio de margen % debida a que cada categoría gana o pierde margen.
+	measure 'Efecto Tasa Margen (pp)' =
+			VAR TotalActual = CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+			RETURN
+			    IF (
+			        HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas AA] ),
+			        100
+			            * SUMX (
+			                VALUES ( Productos[Categoría] ),
+			                DIVIDE ( [Ventas Netas], TotalActual ) * ( [% Margen] - [% Margen AA] )
+			            )
+			    )
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		displayFolder: 07 Rentabilidad
+		lineageTag: c0690c53-aaaa-4994-9668-e6aa19aa870e
+
+	/// Parte del cambio debida al peso de cada categoría en las ventas.
+	measure 'Efecto Mezcla Margen (pp)' =
+			VAR TotalActual = CALCULATE ( [Ventas Netas], ALLSELECTED ( Productos ) )
+			VAR TotalAnterior = CALCULATE ( [Ventas AA], ALLSELECTED ( Productos ) )
+			RETURN
+			    IF (
+			        HASONEVALUE ( Calendario[Año] ) && NOT ISBLANK ( [Ventas AA] ),
+			        100
+			            * SUMX (
+			                VALUES ( Productos[Categoría] ),
+			                ( DIVIDE ( [Ventas Netas], TotalActual ) - DIVIDE ( [Ventas AA], TotalAnterior ) )
+			                    * [% Margen AA]
+			            )
+			    )
+		formatString: +0.00 "pp";-0.00 "pp";0.00 "pp"
+		displayFolder: 07 Rentabilidad
+		lineageTag: 51b5d5ee-87f7-4635-9304-b4c20beb7d02
+
+	/// SUPUESTO ilustrativo: crecer 10 % sobre el año anterior.
+	measure 'Meta Ventas' = [Ventas AA] * 1.10
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 08 Metas
+		lineageTag: 2b19d14a-a692-4f25-8aa3-e3abd26bac4b
+
+	measure '% Cumplimiento Meta' = IF ( HASONEVALUE ( Calendario[Año] ), DIVIDE ( [Ventas Netas], [Meta Ventas] ) )
+		formatString: 0.0 %;-0.0 %;0.0 %
+		displayFolder: 08 Metas
+		lineageTag: 58b2c661-a0e5-45f9-8bcb-94d0e15eaffd
+
+	measure 'Real (serie pronóstico)' = SUM ( Pronostico[Ventas Reales] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 09 Pronóstico
+		lineageTag: 976c6f45-0f9d-45f3-9dbf-ac30dfe4be7e
+
+	measure 'Ventas Pronosticadas' = SUM ( Pronostico[Pronóstico] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 09 Pronóstico
+		lineageTag: a2b08ff4-db26-467e-a3de-15a3b13ef0e4
+
+	measure 'Pronóstico Límite Inferior' = SUM ( Pronostico[Límite Inferior] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 09 Pronóstico
+		lineageTag: f7d9407d-32c1-48df-95b3-5fd2e2d0b297
+
+	measure 'Pronóstico Límite Superior' = SUM ( Pronostico[Límite Superior] )
+		formatString: \$ #,0;-\$ #,0
+		displayFolder: 09 Pronóstico
+		lineageTag: f426768e-8ef4-4e36-b0db-b47f1b71c914
+
+	/// Formato condicional > Valor del campo.
+	measure 'Color Crecimiento Ventas' = IF ( [% Crecimiento Ventas AA] >= 0, "#006300", "#D03B3B" )
+		displayFolder: 10 Formato y textos
+		lineageTag: 55e40432-4253-4746-985b-420a1a510e4d
+
+	measure 'Color Variación Margen' = IF ( [Variación % Margen (pp)] >= 0, "#006300", "#D03B3B" )
+		displayFolder: 10 Formato y textos
+		lineageTag: 9a5f2b77-94ba-49c6-a51e-6ce06b9b0fe4
+
+	/// Rojo < 15 %, ámbar < 25 %, verde en adelante.
+	measure 'Color Margen' =
+			SWITCH (
+			    TRUE (),
+			    ISBLANK ( [% Margen] ), BLANK (),
+			    [% Margen] < 0.15, "#D03B3B",
+			    [% Margen] < 0.25, "#EDA100",
+			    "#006300"
+			)
+		displayFolder: 10 Formato y textos
+		lineageTag: 6d9a5160-6f6d-4d90-aaa3-1fa4213c510b
+
+	measure 'Texto Crecimiento Ventas' =
+			VAR Crecimiento = [% Crecimiento Ventas AA]
+			RETURN
+			    IF (
+			        ISBLANK ( Crecimiento ),
+			        "Sin año de comparación",
+			        IF ( Crecimiento >= 0, "▲ ", "▼ " )
+			            & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: fd63a882-d931-4669-9821-5593c17d068a
+
+	measure 'Texto Variación Margen' =
+			VAR Cambio = [Variación % Margen (pp)]
+			RETURN
+			    IF (
+			        ISBLANK ( Cambio ),
+			        "Sin año de comparación",
+			        IF ( Cambio >= 0, "▲ ", "▼ " ) & FORMAT ( ABS ( Cambio ), "0.00", "en-US" ) & " pp vs año anterior"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: 9d107fb7-1080-4174-a0ab-9676d60fa05e
+
+	measure 'Título Periodo' =
+			"Resultados "
+			    & IF (
+			        HASONEVALUE ( Calendario[Año] ),
+			        FORMAT ( SELECTEDVALUE ( Calendario[Año] ), "0" ),
+			        "2023-2025"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: abe9c1eb-7045-4498-b768-a1665e2d5a2d
+
+	measure 'Texto Última Fecha' = "Datos hasta " & FORMAT ( CALCULATE ( MAX ( Ventas[Fecha] ), REMOVEFILTERS () ), "dd/mm/yyyy" )
+		displayFolder: 10 Formato y textos
+		lineageTag: 8f07de3d-b375-440c-a36d-8e95bdf51f45
+
+	measure 'Texto Crecimiento Margen' =
+			VAR Crecimiento = [% Crecimiento Margen AA]
+			RETURN
+			    IF (
+			        ISBLANK ( Crecimiento ),
+			        "Sin año de comparación",
+			        IF ( Crecimiento >= 0, "▲ ", "▼ " )
+			            & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: bb7ea3d1-b2f2-40b1-901b-32bc8e967726
+
+	measure 'Texto Crecimiento Pedidos' =
+			VAR Crecimiento = [% Crecimiento Pedidos AA]
+			RETURN
+			    IF (
+			        ISBLANK ( Crecimiento ),
+			        "Sin año de comparación",
+			        IF ( Crecimiento >= 0, "▲ ", "▼ " )
+			            & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: 5bf6e3aa-a60c-4d2f-b7e3-71b5b0c6252c
+
+	measure 'Texto Crecimiento Ticket' =
+			VAR Crecimiento = [% Crecimiento Ticket AA]
+			RETURN
+			    IF (
+			        ISBLANK ( Crecimiento ),
+			        "Sin año de comparación",
+			        IF ( Crecimiento >= 0, "▲ ", "▼ " )
+			            & FORMAT ( ABS ( Crecimiento ), "0.0 %", "en-US" ) & " vs año anterior"
+			    )
+		displayFolder: 10 Formato y textos
+		lineageTag: 597a31ba-d6a3-4ec4-8d73-d84a26e3f516
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: f0e218fa-d315-4ec4-b550-5e420132f37d
+		summarizeBy: none
+		sourceColumn: [Value]
+
+	partition _Medidas = calculated
+		mode: import
+		source = { BLANK () }
+

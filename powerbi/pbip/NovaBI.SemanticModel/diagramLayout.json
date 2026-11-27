@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 867.52949413958663,
+            "y": 353.72586239053726
+          },
+          "nodeIndex": "_Medidas",
+          "nodeLineageTag": "211e1db5-4d1d-4e4a-8e1d-9cb53cfd5bdc",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 633.52949413958675,
+            "y": 303.785153336431
+          },
+          "nodeIndex": "Calendario",
+          "nodeLineageTag": "de33699d-75b6-403b-b60d-86c988a963b8",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": 303.66932596752144
+          },
+          "nodeIndex": "Clientes",
+          "nodeLineageTag": "f659409d-67a5-42f0-a361-3586772961fa",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 280.28554094775075,
+            "y": 657.45172478107452
+          },
+          "nodeIndex": "Productos",
+          "nodeLineageTag": "eed23f8d-dc52-4e3e-8490-e20075893bbe",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1151.5294941395866,
+            "y": 379.72586239053726
+          },
+          "nodeIndex": "Pronostico",
+          "nodeLineageTag": "f1af4a14-859c-4ead-a146-74905c7e2b28",
+          "size": {
+            "height": 248,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 405.10974654705655,
+            "y": -50
+          },
+          "nodeIndex": "Tiendas",
+          "nodeLineageTag": "e3079797-8f73-45f5-8116-ddd909e60a62",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1435.5294941395866,
+            "y": 403.72586239053726
+          },
+          "nodeIndex": "Top N",
+          "nodeLineageTag": "1f14b118-cd12-4efb-9ebb-bdf595aeee97",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 346.74754960219872,
+            "y": 303.73024127352261
+          },
+          "nodeIndex": "Ventas",
+          "nodeLineageTag": "a73da381-887c-4633-9564-048888dd3ade",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "Todas las tablas",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "Todas las tablas",
+  "defaultDiagram": "Todas las tablas"
+}
