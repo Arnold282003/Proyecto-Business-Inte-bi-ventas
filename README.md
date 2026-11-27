@@ -13,16 +13,7 @@ de calidad, modelo en estrella, SQL, análisis en Python, dos modelos sencillos 
 
 ![Resumen ejecutivo](docs/img/powerbi_1_resumen.jpg)
 
-*Captura real de Power BI Desktop.*
 
-### Cómo abrirlo
-
-1. Instala [Power BI Desktop](https://www.microsoft.com/es-es/power-platform/products/power-bi/desktop)
-   (gratuito, solo Windows).
-2. Descarga el archivo con el enlace de arriba.
-3. Ábrelo. **Los datos vienen incluidos:** no hace falta actualizar, ni Python, ni una base de datos.
-
-GitHub no muestra archivos `.pbix` en el navegador; abajo tienes las capturas de las demás páginas.
 
 <details>
 <summary><b>Ver las otras 5 páginas</b></summary>
