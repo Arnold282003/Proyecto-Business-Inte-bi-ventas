@@ -9,7 +9,7 @@ de calidad, modelo en estrella, SQL, análisis en Python, dos modelos sencillos 
 
 ## Dashboard en Power BI
 
-**[⬇ Descargar NovaMarket.pbix](powerbi/NovaMarket.pbix?raw=true)** (3 MB, 6 páginas)
+**[⬇ Descargar NovaMarket.pbix](https://github.com/Arnold282003/Proyecto-Business-Inte-bi-ventas/raw/main/powerbi/NovaMarket.pbix)** (3 MB, 6 páginas)
 
 ![Resumen ejecutivo](docs/img/powerbi_1_resumen.jpg)
 
